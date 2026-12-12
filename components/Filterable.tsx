@@ -45,13 +45,13 @@ export function Filterable({ rules }: { rules: AirlineRule[] }) {
       <h3 className="mt-6 mb-2 !text-base">What happened to you</h3>
       <div className="flex flex-wrap gap-2">
         {who.map(([l]) => (
-          <button key={l} type="button" className="filter" aria-pressed={picked.includes(l)}
+          <button key={l} type="button" className="filter" data-event="filter_use" data-label={l} aria-pressed={picked.includes(l)}
             onClick={() => { setTopic("all"); setPicked(picked.includes(l) ? picked.filter((x) => x !== l) : [...picked, l]); }}>{l}</button>
         ))}
       </div>
       <div className="tabs mt-5" role="group" aria-label="Topic">
         {tabs.map((t) => (
-          <button key={t.slug} type="button" aria-pressed={topic === t.slug} onClick={() => setTopic(t.slug)}>{t.name}<sup>{t.n}</sup></button>
+          <button key={t.slug} type="button" data-event="topic_tab" data-label={t.slug} aria-pressed={topic === t.slug} onClick={() => setTopic(t.slug)}>{t.name}<sup>{t.n}</sup></button>
         ))}
       </div>
       <p className="text-sm text-muted my-4" aria-live="polite"><b className="text-ink">{shown.length}</b> of {rules.length} rules</p>

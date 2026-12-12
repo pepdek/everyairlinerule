@@ -19,7 +19,7 @@ export default function Page() {
       </ul>
       <p className="mt-4 font-semibold">{GUARANTEE}</p>
       <div className="mt-6">
-        {ready ? <a className="cta" href={link}>Pay $19 securely with Stripe</a>
+        {ready ? <a className="cta" href={link} data-event="begin_checkout">Pay $19 securely with Stripe</a>
           : link ? <p className="panel">Checkout is not fully configured yet, so no payment can be taken.</p>
           : <><p className="panel mb-3">Preview mode: payments are not switched on. No charge.</p><Link className="cta" href="/claim-pack">Preview the packet</Link></>}
       </div>

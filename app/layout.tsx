@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import "./globals.css";
+import { Analytics } from "@/components/Analytics";
 import { display, figures, text } from "./fonts";
 import { clocks, personas, topics, SITE } from "@/lib/rules";
 
@@ -13,7 +14,7 @@ export const metadata: Metadata = {
 const nav = [["/all", "All rules"], ["/a-to-z", "A to Z"], ["/check", "Check my flight"], ["/agent", "For your agent"], ["/my-claim", "My claim"]];
 const every: [string, string][] = [
   ["/all", "All rules, A to Z"], ["/", "The list, with filters"], ["/check", "Check my flight"], ["/my-claim", "My claim"],
-  ["/agent", "For your agent"], ["/how-we-list", "How we verify & list"], ["/sources", "Rule & regulation sources"],
+  ["/agent", "For your agent"], ["/license", "License the data"], ["/how-we-list", "How we verify & list"], ["/sources", "Rule & regulation sources"],
   ["/disclaimer", "Legal & consumer disclaimer"], ["/rules.json", "The data (JSON)"], ["/llms.txt", "llms.txt"],
 ];
 
@@ -52,9 +53,10 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
               <Col title="Every page & trust docs" links={every} />
             </div>
             <p className="mt-12 font-semibold text-white">Stuck at the airport? Bookmark EveryAirlineRule.com or point your AI agent to /llms.txt before you accept a voucher.</p>
-            <p className="mt-2 text-sm">Educational consumer-rights information, not legal advice. Data: CC BY 4.0.</p>
+            <p className="mt-2 text-sm">Educational consumer-rights information, not legal advice. General rules: CC BY 4.0. Airline data: <Link href="/license">licensed</Link>.</p>
           </div>
         </footer>
+        <Analytics />
       </body>
     </html>
   );

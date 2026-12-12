@@ -28,3 +28,11 @@ A buyer can still share their link. If this repository is public, anyone can rea
 `/for/[slug]` (the 15 "Who it's for" footer links needed pages), `/sources`, `/disclaimer`.
 
 Read `CORRECTIONS.md` before changing any number.
+
+## Build variables and secrets
+- `NEXT_PUBLIC_GA_ID`: GA4 measurement id (build variable). No analytics without it.
+- `NEXT_PUBLIC_AIRHELP_LINK`: AirHelp affiliate link (build variable). EU/UK results show the $19 pack until set.
+- `NEXT_PUBLIC_CONTACT_EMAIL`: licensing contact shown on /license (build variable).
+- `API_KEYS`: comma-separated license keys for /api/v1/airlines (secret).
+
+Agent endpoints: /agent, /mcp, /api/v1/{rules,check,airlines}.

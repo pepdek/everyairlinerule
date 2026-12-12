@@ -5,6 +5,7 @@ import { Situation, check, defaultSituation, events } from "@/lib/checker";
 import { Details, Pack, emptyDetails, fill, groupTotal, party } from "@/lib/claim";
 import { KEYS, download, load, save } from "@/lib/storage";
 import { GUARANTEE } from "@/lib/guarantee";
+import { track } from "@/lib/analytics";
 
 const fields: [keyof Details, string][] = [["name", "Your name"], ["airline", "Airline"], ["flight", "Flight number"], ["date", "Flight date"],
   ["route", "From - to"], ["pnr", "Booking code (PNR)"], ["amount", "Amount paid"], ["payment", "Paid with (credit card, miles...)"]];
@@ -26,6 +27,11 @@ export default function ClaimPack({ locked }: { locked: boolean }) {
       if (r.status === 402) return setState("locked");
       if (!r.ok) return setState("error");
       setPack(await r.json());
+      // Once per browser, after a real return from Stripe. The payment id is never sent to analytics.
+      if (locked && new URLSearchParams(location.search).has("session_id") && !load("ear.purchased", false)) {
+        save("ear.purchased", true);
+        setTimeout(() => track("purchase", { value: 19, currency: "USD" }), 1500);
+      }
       if (id) save(KEYS.session, id);
       setState("open");
     }).catch(() => setState("error"));
@@ -44,7 +50,7 @@ export default function ClaimPack({ locked }: { locked: boolean }) {
   const total = groupTotal(s, party(d).length);
   const all = `# Claim pack\n\n## Demand letter\n\n${letter}\n## Escalation checklist\n\n${steps.map((x) => `- [ ] ${x}`).join("\n")}\n\n## If the airline says no\n\n${answers.map((a) => `### "${a.says}"\n\nSend: ${a.reply}\n\nWhen they are right: ${a.theyAreRight}`).join("\n\n")}\n\n## AI agent prompt\n\n${prompt}\n`;
   const copy = (key: string, body: string) => (
-    <button className="btn print:hidden" onClick={() => navigator.clipboard.writeText(body).then(() => setCopied(key))}>{copied === key ? "Copied" : "Copy"}</button>
+    <button className="btn print:hidden" onClick={() => navigator.clipboard.writeText(body).then(() => { setCopied(key); track("pack_copy"); })}>{copied === key ? "Copied" : "Copy"}</button>
   );
   const { warnings, results } = check(s);
   return (
@@ -67,8 +73,8 @@ export default function ClaimPack({ locked }: { locked: boolean }) {
       </label>
       {total && <p className="panel mt-3"><b>Whole booking:</b> {total}, if the conditions apply.</p>}
       <div className="mt-6 flex flex-wrap gap-3 print:hidden">
-        <button className="cta" onClick={() => download("claim-pack.md", all)}>Download the pack</button>
-        <button className="btn" onClick={() => window.print()}>Print / save PDF</button>
+        <button className="cta" onClick={() => download("claim-pack.md", all)} data-event="pack_download">Download the pack</button>
+        <button className="btn" onClick={() => window.print()} data-event="pack_print">Print / save PDF</button>
       </div>
       <h2>Demand letter</h2>{copy("l", letter)}<pre className="box mt-2">{letter}</pre>
       <h2>Send and escalate</h2><ol className="list-decimal pl-6 space-y-2">{steps.map((x) => <li key={x} className="break-words">{x}</li>)}</ol>

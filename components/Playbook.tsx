@@ -1,6 +1,6 @@
 import Link from "next/link";
 import { AirlineRule, hrefFor } from "@/lib/rules";
-import { Offer } from "./Offer";
+import { Offers } from "./Offers";
 
 const Block = ({ title, items }: { title: string; items: string[] }) => (
   <><h2>{title}</h2><ul className="b space-y-1">{items.map((i) => <li key={i}>{i}</li>)}</ul></>
@@ -19,7 +19,7 @@ export function Playbook({ r }: { r: AirlineRule }) {
       <h2>Done by your agent</h2><pre className="box">{r.doneByAgentPrompt}</pre>
       {r.effectiveNote && <><h2>Effective-date note</h2><p>{r.effectiveNote}</p></>}
       <p className="panel mt-8 text-sm">Source: <a className="u" href={r.sourceUrl}>{r.sourceCitation}</a><br />Last verified: {r.lastVerified}<br /><a className="u" href={`${hrefFor(r)}.md`}>Markdown version</a></p>
-      <Offer />
+      <Offers us={r.jurisdiction !== "EU261" && r.jurisdiction !== "UK261"} europe={r.jurisdiction === "EU261" || r.jurisdiction === "UK261"} />
     </article>
   );
 }

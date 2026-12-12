@@ -46,6 +46,13 @@ export const llmsTxt = () => `# EveryAirlineRule.com
 License: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Attribute EveryAirlineRule.com.
 Check each entry's "Last verified" date and source before relying on it.
 
+## For agents
+- ${SITE}/agent : prompt, MCP server and API instructions
+- ${SITE}/mcp : MCP server (Streamable HTTP, no key)
+- ${SITE}/api/v1/check : match a disruption to a rule (event, region, leg)
+- ${SITE}/api/v1/rules : search rules (q, jurisdiction)
+- ${SITE}/license : commercial license for airline-by-airline data (not yet on sale)
+
 ## Full data
 - ${SITE}/rules.md : every rule in one Markdown file
 - ${SITE}/rules.json : machine-readable dataset (${rules.length} entries)

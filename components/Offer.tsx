@@ -13,7 +13,7 @@ export function Offer() {
         <li>A filing checklist for DOT or your national regulator</li>
         <li>A prompt that has your AI assistant turn your booking code, receipts and times into a 1-page timeline</li>
       </ul>
-      <Link href="/checkout" className="cta mt-5">Get the $19 claim pack</Link>
+      <Link href="/checkout" className="cta mt-5" data-event="offer_click" data-label="pack">Get the $19 claim pack</Link>
       <p className="mt-3 font-semibold">{GUARANTEE}</p>
       <p className="text-sm text-muted mt-3">Instant download and browser access. Educational self-help tools, not legal representation.</p>
     </section>

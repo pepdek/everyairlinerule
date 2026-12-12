@@ -8,7 +8,7 @@ Build `EveryAirlineRule.com`, a fast, static-first, agent-readable passenger rig
 - **Design:** `DESIGN.md` governs the look and copy style. Cool palette only: white, ink `#0D1C2B`, one signal colour `#00607A` for the main action and the pen strike.
 - **Typography & Copy Rules:**
   - Fifth-grade reading level. Numbers over adjectives ("7 business days", "3+ hours domestic / 6+ hours international", "$19 once").
-  - Zero fluff, zero stock photos, zero popups, zero subscription pricing.
+  - Zero fluff, zero stock photos, zero popups, zero subscription pricing for travellers (the B2B data license at /license is monthly).
   - Educational consumer rights information, not legal advice.
 
 ## Mandatory Agent-First Architecture (EveryTaxBreak Mirror)

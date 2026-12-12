@@ -4,7 +4,8 @@ import { useEffect, useState } from "react";
 import { EuLeg, Region, Situation, check, defaultSituation, events } from "@/lib/checker";
 import { hrefFor } from "@/lib/rules";
 import { load, save, KEYS } from "@/lib/storage";
-import { Offer } from "./Offer";
+import { Offers } from "./Offers";
+import { track } from "@/lib/analytics";
 
 export function Checker() {
   const [s, setS] = useState<Situation>(defaultSituation);
@@ -51,7 +52,7 @@ export function Checker() {
           <label className="flex gap-2 mt-3 text-sm font-semibold"><input type="checkbox" checked={s.notAccepted} onChange={(e) => set({ notAccepted: e.target.checked })} />
             I have NOT accepted a voucher or rebooking yet</label>
         </fieldset>
-        <button type="button" className="cta" onClick={() => setDone(true)}>Check my flight (free)</button>
+        <button type="button" className="cta" onClick={() => { setDone(true); track("check_run", { event_type: s.event, region: s.region }); }}>Check my flight (free)</button>
       </div>
 
       {done && (
@@ -70,7 +71,7 @@ export function Checker() {
               <Link className="u text-sm font-semibold" href={hrefFor(r.rule)}>Read the full playbook</Link>
             </article>
           ))}
-          {results.length > 0 && <Offer />}
+          {results.length > 0 && <Offers us={s.region !== "eu-uk" || s.usLeg} europe={s.region === "eu-uk"} />}
         </div>
       )}
     </div>
