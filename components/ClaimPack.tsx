@@ -2,8 +2,7 @@
 import Link from "next/link";
 import { useEffect, useState } from "react";
 import { Situation, check, defaultSituation, events } from "@/lib/checker";
-import { Details, agentPrompt, demandLetter, emptyDetails, escalation, groupTotal, party } from "@/lib/claim";
-import { replies } from "@/lib/replies";
+import { Details, Pack, emptyDetails, fill, groupTotal, party } from "@/lib/claim";
 import { KEYS, download, load, save } from "@/lib/storage";
 import { GUARANTEE } from "@/lib/guarantee";
 
@@ -11,31 +10,37 @@ const fields: [keyof Details, string][] = [["name", "Your name"], ["airline", "A
   ["route", "From - to"], ["pnr", "Booking code (PNR)"], ["amount", "Amount paid"], ["payment", "Paid with (credit card, miles...)"]];
 
 export default function ClaimPack({ locked }: { locked: boolean }) {
-  const [state, setState] = useState<"checking" | "open" | "locked">(locked ? "checking" : "open");
+  const [state, setState] = useState<"checking" | "open" | "locked" | "error">("checking");
+  const [pack, setPack] = useState<Pack | null>(null);
   const [s, setS] = useState<Situation>(defaultSituation);
   const [d, setD] = useState<Details>(emptyDetails);
   const [copied, setCopied] = useState("");
 
   useEffect(() => {
-    setS(load(KEYS.situation, defaultSituation));
+    const situation = load(KEYS.situation, defaultSituation);
+    setS(situation);
     setD({ ...emptyDetails, ...load<Partial<Details>>(KEYS.details, {}) });
-    if (!locked) return;
     const id = new URLSearchParams(location.search).get("session_id") || load<string>(KEYS.session, "");
-    if (!id) return setState("locked");
-    fetch(`/api/verify?session_id=${encodeURIComponent(id)}`).then((r) => {
-      if (r.ok) save(KEYS.session, id);
-      setState(r.ok ? "open" : "locked");
-    }).catch(() => setState("locked"));
-  }, [locked]);
+    const query = new URLSearchParams(Object.entries({ ...situation, session_id: id }).map(([k, v]) => [k, String(v)]));
+    fetch(`/api/pack?${query}`).then(async (r) => {
+      if (r.status === 402) return setState("locked");
+      if (!r.ok) return setState("error");
+      setPack(await r.json());
+      if (id) save(KEYS.session, id);
+      setState("open");
+    }).catch(() => setState("error"));
+  }, []);
 
   if (state === "checking") return <p>Checking your payment...</p>;
   if (state === "locked")
     return (<div><h1>Claim pack locked</h1><p className="mt-3">We could not confirm a payment. If you paid, open the link Stripe sent you back to, or contact support with your receipt.</p><Link className="cta mt-4" href="/checkout">Go to checkout</Link></div>);
 
-  const letter = demandLetter(s, d);
-  const steps = escalation(s);
-  const prompt = agentPrompt(s, d);
-  const answers = replies(s);
+  if (state === "error" || !pack)
+    return (<div><h1>The pack did not load</h1><p className="mt-3">Check your connection and reload this page. Your details are still saved in this browser.</p></div>);
+
+  const letter = fill(pack.letter, d, pack.cardNote);
+  const prompt = fill(pack.prompt, d, pack.cardNote);
+  const { steps, replies: answers } = pack;
   const total = groupTotal(s, party(d).length);
   const all = `# Claim pack\n\n## Demand letter\n\n${letter}\n## Escalation checklist\n\n${steps.map((x) => `- [ ] ${x}`).join("\n")}\n\n## If the airline says no\n\n${answers.map((a) => `### "${a.says}"\n\nSend: ${a.reply}\n\nWhen they are right: ${a.theyAreRight}`).join("\n\n")}\n\n## AI agent prompt\n\n${prompt}\n`;
   const copy = (key: string, body: string) => (

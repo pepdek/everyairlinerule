@@ -1,14 +1,73 @@
-import type { Situation } from "./checker";
+import "server-only";
+import { Situation, check, events } from "../checker";
+import { Pack } from "../claim";
+import { SITE, hrefFor } from "../rules";
 
-export interface Reply { says: string; reply: string; theyAreRight: string }
+function letter(s: Situation): string {
+  const { results } = check(s);
+  if (!results.length) return "No covered rule matched this route, so no demand letter was generated.";
+  const what = events.find(([k]) => k === s.event)![1].toLowerCase();
+  const asks: Record<Situation["event"], string> = {
+    canceled: "I decline travel credit and alternative compensation. Please refund the unused airfare, taxes and fees to my original form of payment.",
+    delayed: "I did not accept the changed itinerary or any alternative compensation. Please refund the unused airfare, taxes and fees to my original form of payment.",
+    bumped: "I did not volunteer to give up my seat. Please pay the denied boarding compensation that applies, in cash or check.",
+    bag: "Please refund my checked bag fee where the delay threshold was met, and reimburse my documented expenses.",
+    downgrade: "I was seated below the class I paid for, or did not receive a service I paid for. Please refund the amount owed to my original form of payment.",
+  };
+  let ask = asks[s.event];
+  if (s.region === "eu-uk" && results[0].rule.slug.endsWith("261-compensation"))
+    ask = `Please pay the fixed compensation that applies to my flight distance under ${results[0].rule.jurisdiction}, and refund or reimburse any amount also due under it.`;
+  if (!s.notAccepted && (s.event === "canceled" || s.event === "delayed"))
+    ask = "I previously accepted an offer. Please send me the exact terms I agreed to, and refund or pay any amount still owed to me.";
+  return `To: {{airline}} Customer Relations
+From: {{name}}
+Booking reference: {{pnr}}
+Flight: {{flight}}, {{route}}, {{date}}
+Amount paid{{forAll}}: {{amount}} by {{payment}}
+
+What happened: ${what}. [Add times, what you were told, and what you did.]
+
+${ask}
+{{groupBlock}}
+Rule${results.length > 1 ? "s" : ""} relied on:
+${results.map((r) => `- ${r.rule.sourceCitation}: ${r.rule.title}`).join("\n")}
+
+Please reply in writing. If this is not resolved, I intend to file with the appropriate regulator{{cardNote}}.
+
+{{signatures}}
+`;
+}
+
+function escalation(s: Situation): string[] {
+  const steps = [
+    "Send the letter through the airline's written claim or refund form. Save a copy and the confirmation number.",
+    "Paid by credit card for something not delivered? Dispute it in writing within 60 days of the statement. Do not wait for the airline past that date.",
+  ];
+  if (s.region !== "eu-uk" || s.usLeg)
+    steps.push("No fix? File with DOT: https://www.transportation.gov/airconsumer/file-consumer-complaint (airlines must answer written complaints within 60 days).");
+  if (s.region === "eu-uk" && s.leg.startsWith("eu"))
+    steps.push("No fix? Contact the national enforcement body where it happened: https://transport.ec.europa.eu/transport-themes/passenger-rights/national-enforcement-bodies-neb_en");
+  if (s.region === "eu-uk" && s.leg.startsWith("uk"))
+    steps.push("No fix? Check the CAA complaint and dispute-scheme route: https://www.caa.co.uk/air-passengers/travel-problems-and-rights/travel-complaints/how-the-caa-can-help/");
+  steps.push("Keep every reply. Note the date you sent each message.");
+  return steps;
+}
+
+function agentPrompt(s: Situation): string {
+  const urls = check(s).results.map((r) => `${SITE}${hrefFor(r.rule)}.md`).join(" and ");
+  return `You are helping me with an air travel claim. Read ${urls || SITE + "/rules.md"}.
+Booking: {{pnr}}, {{airline}} {{flight}}, {{route}}, {{date}}.
+I will paste receipts, emails and timestamps. Organize them into a 1-page timeline (time, event, proof).
+Flag anything missing. Tell me plainly if a condition is not met. Never invent times, amounts or rules. Do not send anything for me.`;
+}
 
 /** Answers to the usual refusals, matched to the traveller's situation. */
-export function replies(s: Situation): Reply[] {
+function replies(s: Situation): Pack["replies"] {
   const euUk = s.region === "eu-uk";
   const us = !euUk || s.usLeg;
   const law = s.leg.startsWith("uk") ? "UK261" : "EU261";
   const refundEvent = s.event === "canceled" || s.event === "delayed";
-  const out: Reply[] = [];
+  const out: Pack["replies"] = [];
 
   if (refundEvent && us) out.push({
     says: "It was weather or air traffic control, so we owe you nothing.",
@@ -67,4 +126,8 @@ export function replies(s: Situation): Reply[] {
     theyAreRight: "If an agency is the merchant of record (its name is on your card statement), the airfare refund comes from the agency.",
   });
   return out;
+}
+
+export function buildPack(s: Situation): Pack {
+  return { letter: letter(s), prompt: agentPrompt(s), steps: escalation(s), replies: replies(s), cardNote: " and dispute the charge with my card issuer" };
 }

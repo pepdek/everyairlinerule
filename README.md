@@ -21,8 +21,8 @@ Change `scripts/build-data.py`, then `npm run data`. Do not hand-edit `data/rule
 Without the link, the site runs in free preview mode.
 
 ## Limits of the paywall
-The server confirms the Stripe session was paid $19. A buyer can share their link, and the letter
-templates ship in the browser code, so a technical user can get them without paying.
+Letter and reply wording lives in `lib/server/` and is sent by `/api/pack` only for a paid $19 session.
+A buyer can still share their link. If this repository is public, anyone can read the wording here.
 
 ## Routes added beyond the spec
 `/for/[slug]` (the 15 "Who it's for" footer links needed pages), `/sources`, `/disclaimer`.
