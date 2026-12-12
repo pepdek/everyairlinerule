@@ -17,19 +17,19 @@ export function Checker() {
   };
   const { results, warnings } = check(s);
   const chip = (on: boolean, label: string, fn: () => void) => (
-    <button type="button" key={label} className="chip" aria-pressed={on} onClick={fn}>{label}</button>
+    <button type="button" key={label} className="toggle" aria-pressed={on} onClick={fn}>{label}</button>
   );
   return (
     <div>
-      <div className="card space-y-5">
+      <div className="panel space-y-6">
         <fieldset>
-          <legend className="font-bold mb-2">1. What happened?</legend>
+          <legend className="display mb-3">What happened?</legend>
           <div className="flex flex-wrap gap-2 text-sm">
             {events.map(([k, l]) => chip(s.event === k, l, () => set({ event: k })))}
           </div>
         </fieldset>
         <fieldset>
-          <legend className="font-bold mb-2">2. Route &amp; voucher check</legend>
+          <legend className="display mb-3">Where were you flying?</legend>
           <div className="flex flex-wrap gap-2 text-sm">
             {([["us-domestic", "US Domestic"], ["us-intl", "US International"], ["eu-uk", "Touches EU or UK"]] as [Region, string][])
               .map(([k, l]) => chip(s.region === k, l, () => set({ region: k })))}
@@ -55,19 +55,18 @@ export function Checker() {
       </div>
 
       {done && (
-        <div aria-live="polite">
+        <div aria-live="polite" className="arrive">
           <h2>Your result</h2>
-          {warnings.map((w) => <p key={w} className="card font-semibold mb-3" style={{ borderColor: "#ea580c" }}>{w}</p>)}
+          {warnings.map((w) => <p key={w} className="alert mb-3">{w}</p>)}
           {results.map((r) => (
-            <article key={r.rule.slug} className="card mb-3">
-              <p className="text-xs text-slate2">{r.rule.jurisdiction}</p>
-              <h3 className="font-bold text-lg">{r.rule.title}</h3>
-              <p className="text-2xl font-extrabold mt-1">{r.rule.headlineNumber}</p>
+            <article key={r.rule.slug} className="panel mb-3">
+              <h3>{r.rule.title}</h3>
+              <p className="figure text-xl sm:text-2xl mt-3">{r.rule.headlineNumber}</p>
               <p className="mt-2 text-sm"><b>Clock:</b> {r.clock}</p>
               <p className="mt-1 text-sm">{r.note}</p>
               <p className="mt-3 text-sm font-bold">Do NOT:</p>
               <ul className="b text-sm">{r.dont.map((d) => <li key={d}>{d}</li>)}</ul>
-              <p className="mt-3 text-sm"><b>Cite:</b> <a className="u" href={r.rule.sourceUrl}>{r.rule.sourceCitation}</a> · verified {r.rule.lastVerified}</p>
+              <p className="mt-3 text-sm"><b>Cite:</b> <a className="u" href={r.rule.sourceUrl}>{r.rule.sourceCitation}</a> ({r.rule.jurisdiction}, verified {r.rule.lastVerified})</p>
               <Link className="u text-sm font-semibold" href={hrefFor(r.rule)}>Read the full playbook</Link>
             </article>
           ))}

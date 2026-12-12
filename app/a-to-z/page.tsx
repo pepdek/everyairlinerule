@@ -8,9 +8,9 @@ export default function Page() {
   ]);
   const letter = (t: string) => (/^[a-z]/i.test(t) ? t[0].toUpperCase() : "#");
   const groups = Object.entries(Object.groupBy(entries, (e) => letter(e.term))).sort(([a], [b]) => a.localeCompare(b));
-  return (<><h1>A to Z</h1><p className="mt-2 text-slate2">By rule, trigger or statute.</p>{groups.map(([l, es]) => (
+  return (<><h1>A to Z</h1><p className="mt-3 text-muted">By rule, trigger or statute.</p>{groups.map(([l, es]) => (
     <section key={l}><h2>{l}</h2><ul className="space-y-1">{es!.sort((a, b) => a.term.localeCompare(b.term)).map((e, i) => (
-      <li key={i}><Link className="u" href={hrefFor(e.r)}>{e.term}</Link>{e.term !== e.r.title && <span className="text-sm text-slate2"> · {e.r.title}</span>}</li>
+      <li key={i}><Link className="u" href={hrefFor(e.r)}>{e.term}</Link>{e.term !== e.r.title && <span className="text-sm text-muted">, {e.r.title}</span>}</li>
     ))}</ul></section>
   ))}</>);
 }

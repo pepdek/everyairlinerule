@@ -3,13 +3,15 @@ import { AirlineRule, hrefFor } from "@/lib/rules";
 
 export function RuleList({ rules }: { rules: AirlineRule[] }) {
   return (
-    <ul className="grid gap-3 sm:grid-cols-2">
+    <ul className="ledger">
       {rules.map((r) => (
-        <li key={r.slug} className="card">
-          <p className="text-xs text-slate2">{r.jurisdiction} · {r.topicName}</p>
-          <Link href={hrefFor(r)} className="font-bold u">{r.title}</Link>
-          <p className="text-sm font-semibold mt-1">{r.headlineNumber}</p>
-          <p className="text-sm text-slate2 mt-1">{r.plainEnglishSummary}</p>
+        <li key={r.slug}>
+          <p className="figure text-sm">{r.headlineNumber}</p>
+          <div>
+            <h3><Link href={hrefFor(r)} className="u">{r.title}</Link></h3>
+            <p className="mt-1">{r.plainEnglishSummary}</p>
+            <p className="mt-1 text-sm text-muted">{r.jurisdiction}. Topic: {r.topicName}</p>
+          </div>
         </li>
       ))}
     </ul>

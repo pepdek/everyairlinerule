@@ -18,7 +18,7 @@ export default function MyClaim() {
   return (
     <div>
       <h1>My claim</h1>
-      <p className="mt-2 text-slate2">Saved only in this browser. Export a copy so you do not lose it.</p>
+      <p className="mt-2 text-muted">Saved only in this browser. Export a copy so you do not lose it.</p>
       <label className="block mt-4 text-sm">Flight / booking code<input className="field" value={c.flight} onChange={(x) => up({ flight: x.target.value })} /></label>
       <h2>Checklist</h2>
       <ul className="space-y-2">{CHECKS.map((x) => (
@@ -29,16 +29,16 @@ export default function MyClaim() {
       <form className="flex flex-wrap gap-2" onSubmit={(v) => { v.preventDefault(); if (!e.what.trim()) return; up({ timeline: [...c.timeline, e].sort((a, b) => a.when.localeCompare(b.when)) }); setE({ when: "", what: "" }); }}>
         <input type="datetime-local" aria-label="Date and time" className="field !w-auto" value={e.when} onChange={(v) => setE({ ...e, when: v.target.value })} />
         <input aria-label="What happened" placeholder="What happened" className="field flex-1 min-w-52" value={e.what} onChange={(v) => setE({ ...e, what: v.target.value })} />
-        <button className="chip">Add</button>
+        <button className="btn">Add</button>
       </form>
       <ul className="mt-3 space-y-1">{c.timeline.map((t, i) => (
-        <li key={i} className="flex gap-3 text-sm"><span className="text-slate2">{t.when.replace("T", " ") || "no time"}</span><span className="flex-1">{t.what}</span>
+        <li key={i} className="flex gap-3 text-sm"><span className="text-muted">{t.when.replace("T", " ") || "no time"}</span><span className="flex-1">{t.what}</span>
           <button className="u" onClick={() => up({ timeline: c.timeline.filter((_, j) => j !== i) })}>Remove</button></li>
       ))}</ul>
       <h2>Notes</h2><textarea aria-label="Notes" className="field" rows={4} value={c.notes} onChange={(v) => up({ notes: v.target.value })} />
       <div className="mt-4 flex gap-3">
         <button className="cta" onClick={() => download("claim-brief.md", md())}>Export Markdown</button>
-        <button className="chip" onClick={() => { if (confirm("Clear this claim?")) up(empty); }}>Clear</button>
+        <button className="btn" onClick={() => { if (confirm("Clear this claim?")) up(empty); }}>Clear</button>
       </div>
     </div>
   );

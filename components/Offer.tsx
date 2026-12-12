@@ -2,20 +2,17 @@ import Link from "next/link";
 
 export function Offer() {
   return (
-    <section className="mt-12" aria-labelledby="offer">
-      <h2 id="offer">Skip the 2-hour hold music. Send the exact demand.</h2>
-      <div className="card max-w-xl">
-        <p className="font-bold text-lg">Cash Claim &amp; DOT Escalation Pack</p>
-        <p className="mt-1"><span className="text-4xl font-extrabold">$19</span> once <span className="text-slate2 text-sm">· No subscription. Instant access.</span></p>
-        <ol className="mt-4 space-y-2 text-sm">
-          <li>1. Pre-filled Cash Refund / EU261 Demand Letter citing the exact CFR or EU regulation for your flight</li>
-          <li>2. Where to send it: written-claim routine, regulator links and card-dispute route</li>
-          <li>3. Step-by-step DOT / national regulator filing checklist</li>
-          <li>4. Copy-paste AI Agent prompt to organize your PNR, receipts, and timestamps into a 1-page timeline</li>
-        </ol>
-        <Link href="/checkout" className="cta mt-4">Get My Cash Claim Packet — $19 once</Link>
-        <p className="text-xs text-slate2 mt-2">Instant download + browser access. Educational self-help tools, not legal representation.</p>
-      </div>
+    <section className="mt-14 panel max-w-2xl" aria-labelledby="offer">
+      <h2 id="offer" style={{ marginTop: 0 }}>Skip the hold music. Send the demand in writing.</h2>
+      <p>The Cash Claim and DOT Escalation Pack costs <span className="figure text-2xl">$19</span> once, with no subscription. You get:</p>
+      <ul className="b mt-3 space-y-2">
+        <li>A pre-filled cash refund or EU261 demand letter citing the regulation for your flight</li>
+        <li>Where to send it, the regulator links and the card dispute route</li>
+        <li>A filing checklist for DOT or your national regulator</li>
+        <li>A prompt that has your AI assistant turn your booking code, receipts and times into a 1-page timeline</li>
+      </ul>
+      <Link href="/checkout" className="cta mt-5">Get the $19 claim pack</Link>
+      <p className="text-sm text-muted mt-3">Instant download and browser access. Educational self-help tools, not legal representation.</p>
     </section>
   );
 }

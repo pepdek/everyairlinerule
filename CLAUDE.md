@@ -5,10 +5,7 @@ Build `EveryAirlineRule.com`, a fast, static-first, agent-readable passenger rig
 
 ## Tech Stack & Design Constraints
 - **Framework:** Next.js (App Router) + TypeScript + Tailwind CSS (or Astro if static-first preferred—Next.js App Router handles dynamic `.md` route handlers cleanly).
-- **Color Palette (Marc Lou Principle #2 — 3 Colors Max):**
-  - Background: Pure white (`#FFFFFF`) / subtle card border (`#E5E7EB`)
-  - Text: Crisp black (`#0A0A0A`) / secondary slate (`#4B5563`)
-  - Primary Action / Buy Button: High-contrast Electric Amber/Orange (`#F59E0B` or `#EA580C`) with dark/white bold text.
+- **Design:** `DESIGN.md` governs the look and copy style. Cool palette only: white, ink `#0D1C2B`, one signal colour `#00607A` for the main action and the pen strike.
 - **Typography & Copy Rules:**
   - Fifth-grade reading level. Numbers over adjectives ("7 business days", "3+ hours domestic / 6+ hours international", "$19 once").
   - Zero fluff, zero stock photos, zero popups, zero subscription pricing.

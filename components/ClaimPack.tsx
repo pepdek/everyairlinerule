@@ -35,15 +35,15 @@ export default function ClaimPack({ locked }: { locked: boolean }) {
   const prompt = agentPrompt(s, d);
   const all = `# Claim pack\n\n## Demand letter\n\n${letter}\n## Escalation checklist\n\n${steps.map((x) => `- [ ] ${x}`).join("\n")}\n\n## AI agent prompt\n\n${prompt}\n`;
   const copy = (key: string, body: string) => (
-    <button className="chip text-sm print:hidden" onClick={() => navigator.clipboard.writeText(body).then(() => setCopied(key))}>{copied === key ? "Copied" : "Copy"}</button>
+    <button className="btn print:hidden" onClick={() => navigator.clipboard.writeText(body).then(() => setCopied(key))}>{copied === key ? "Copied" : "Copy"}</button>
   );
   const { warnings, results } = check(s);
   return (
     <div>
-      {!locked && <p className="card mb-4 print:hidden">Preview mode: payments are not switched on.</p>}
+      {!locked && <p className="panel mb-4 print:hidden">Preview mode: payments are not switched on.</p>}
       <h1>Your claim pack</h1>
-      <p className="mt-2 text-slate2">For: {events.find(([k]) => k === s.event)![1]}. Wrong? <Link className="u" href="/check">Redo the check</Link>. Everything stays in your browser.</p>
-      {warnings.map((w) => <p key={w} className="card mt-3 font-semibold">{w}</p>)}
+      <p className="mt-2 text-muted">For: {events.find(([k]) => k === s.event)![1]}. Wrong? <Link className="u" href="/check">Redo the check</Link>. Everything stays in your browser.</p>
+      {warnings.map((w) => <p key={w} className="alert mt-3">{w}</p>)}
       {results.map((r) => <p key={r.rule.slug} className="mt-2 text-sm"><b>Check this applies:</b> {r.note}</p>)}
       <div className="grid gap-3 sm:grid-cols-2 mt-4 print:hidden">
         {fields.map(([k, l]) => (
@@ -54,11 +54,11 @@ export default function ClaimPack({ locked }: { locked: boolean }) {
       </div>
       <div className="mt-6 flex flex-wrap gap-3 print:hidden">
         <button className="cta" onClick={() => download("claim-pack.md", all)}>Download the pack</button>
-        <button className="chip" onClick={() => window.print()}>Print / save PDF</button>
+        <button className="btn" onClick={() => window.print()}>Print / save PDF</button>
       </div>
-      <h2>1. Demand letter</h2>{copy("l", letter)}<pre className="box mt-2">{letter}</pre>
-      <h2>2. Send and escalate</h2><ol className="list-decimal pl-5 space-y-2">{steps.map((x) => <li key={x} className="break-words">{x}</li>)}</ol>
-      <h2>3. AI agent timeline prompt</h2>{copy("p", prompt)}<pre className="box mt-2">{prompt}</pre>
+      <h2>Demand letter</h2>{copy("l", letter)}<pre className="box mt-2">{letter}</pre>
+      <h2>Send and escalate</h2><ol className="list-decimal pl-6 space-y-2">{steps.map((x) => <li key={x} className="break-words">{x}</li>)}</ol>
+      <h2>AI agent timeline prompt</h2>{copy("p", prompt)}<pre className="box mt-2">{prompt}</pre>
     </div>
   );
 }

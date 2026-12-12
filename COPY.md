@@ -1,7 +1,7 @@
 # EveryAirlineRule.com — Exact Landing & $19 Checkout Copy
 
 ## Hero Section (Above the Fold — One Idea, Hard Numbers)
-- **Eyebrow Badge:** `UPDATED FOR 2026 DOT & EU261 RULES • FREE DATABASE + AGENT READY`
+- No eyebrow or badge above the headline (see DESIGN.md).
 - **H1 Headline (5th-grade clarity + numbers):**
   `Airlines hand out $50 vouchers when federal law owes you cash.`
 - **Subheadline:**
@@ -33,8 +33,8 @@
   - `2. Where to send it: written-claim routine, regulator links and card-dispute route`
   - `3. Step-by-step DOT / national regulator filing checklist`
   - `4. Copy-paste AI Agent prompt to organize your PNR, receipts, and timestamps into a 1-page timeline`
-- **Primary CTA Button (High-Contrast Orange):**
-  `Get My Cash Claim Packet — $19 once`
+- **Primary CTA Button (signal colour):**
+  `Get the $19 claim pack`
 - **Micro-guarantee below button:**
   `Instant download + browser access. Educational self-help tools, not legal representation.`
 

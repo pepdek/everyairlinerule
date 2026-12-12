@@ -9,6 +9,7 @@
     "typecheck": "tsc --noEmit",
     "data": "python3 scripts/build-data.py",
     "test": "node scripts/smoke.mjs",
+    "contrast": "node scripts/contrast.mjs",
     "cf:build": "opennextjs-cloudflare build",
     "preview": "opennextjs-cloudflare build && opennextjs-cloudflare preview",
     "deploy": "opennextjs-cloudflare build && opennextjs-cloudflare deploy"

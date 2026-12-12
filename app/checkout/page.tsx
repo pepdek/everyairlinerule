@@ -8,7 +8,7 @@ export default function Page() {
   return (
     <div className="max-w-xl">
       <h1>Cash Claim &amp; DOT Escalation Pack</h1>
-      <p className="mt-3 text-4xl font-extrabold">$19 <span className="text-base font-normal">once. No subscription.</span></p>
+      <p className="mt-4"><span className="figure text-4xl">$19</span> once. No subscription.</p>
       <ul className="b mt-4">
         <li>Pre-filled demand letter for your disruption</li>
         <li>Where and how to send it, plus the card-dispute route</li>
@@ -17,10 +17,10 @@ export default function Page() {
       </ul>
       <div className="mt-6">
         {ready ? <a className="cta" href={link}>Pay $19 securely with Stripe</a>
-          : link ? <p className="card">Checkout is not fully configured yet, so no payment can be taken.</p>
-          : <><p className="card mb-3">Preview mode: payments are not switched on. No charge.</p><Link className="cta" href="/claim-pack">Preview the packet</Link></>}
+          : link ? <p className="panel">Checkout is not fully configured yet, so no payment can be taken.</p>
+          : <><p className="panel mb-3">Preview mode: payments are not switched on. No charge.</p><Link className="cta" href="/claim-pack">Preview the packet</Link></>}
       </div>
-      <p className="text-xs text-slate2 mt-3">Educational self-help tools, not legal representation. Check your result on <Link className="u" href="/check">Check my flight</Link> before buying.</p>
+      <p className="text-xs text-muted mt-3">Educational self-help tools, not legal representation. Check your result on <Link className="u" href="/check">Check my flight</Link> before buying.</p>
     </div>
   );
 }

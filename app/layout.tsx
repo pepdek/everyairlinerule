@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import "./globals.css";
+import { display, figures, text } from "./fonts";
 import { clocks, personas, topics, SITE } from "@/lib/rules";
 
 export const metadata: Metadata = {
@@ -19,8 +20,8 @@ const every: [string, string][] = [
 function Col({ title, links }: { title: string; links: [string, string][] }) {
   return (
     <div>
-      <p className="font-bold mb-2">{title}</p>
-      <ul className="space-y-1 text-sm text-slate2">
+      <p className="display text-white mb-3">{title}</p>
+      <ul className="space-y-1.5 text-sm">
         {links.map(([href, label]) => (
           <li key={label}>
             {/\.(json|txt)$/.test(href) ? <a href={href}>{label}</a> : <Link href={href}>{label}</Link>}
@@ -33,16 +34,16 @@ function Col({ title, links }: { title: string; links: [string, string][] }) {
 
 export default function RootLayout({ children }: { children: React.ReactNode }) {
   return (
-    <html lang="en">
+    <html lang="en" className={`${display.variable} ${figures.variable} ${text.variable}`}>
       <body>
-        <header className="border-b border-line print:hidden">
-          <nav className="mx-auto max-w-5xl flex flex-wrap items-center gap-x-5 gap-y-2 p-4 text-sm">
-            <Link href="/" className="font-extrabold mr-auto">EveryAirlineRule</Link>
+        <header className="print:hidden">
+          <nav className="mx-auto max-w-5xl flex flex-wrap items-center gap-x-5 gap-y-2 px-4 py-5 text-sm">
+            <Link href="/" className="display text-base mr-auto">EveryAirlineRule</Link>
             {nav.map(([href, label]) => <Link key={href} href={href}>{label}</Link>)}
           </nav>
         </header>
-        <main className="mx-auto max-w-5xl px-4 py-8">{children}</main>
-        <footer className="border-t border-line print:hidden">
+        <main className="mx-auto max-w-5xl px-4 pt-6 pb-16">{children}</main>
+        <footer className="bg-ink text-night-text print:hidden [&_:focus-visible]:outline-white">
           <div className="mx-auto max-w-5xl p-4 py-10">
             <div className="grid gap-8 sm:grid-cols-2 lg:grid-cols-4">
               <Col title="Topics" links={topics.map(([s, n]) => [`/topics/${s}`, n])} />
@@ -50,8 +51,8 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
               <Col title="Deadlines & clocks" links={clocks.map(([s, n]) => [`/when/${s}`, n])} />
               <Col title="Every page & trust docs" links={every} />
             </div>
-            <p className="mt-10 text-sm font-semibold">Stuck at the airport? Bookmark EveryAirlineRule.com or point your AI agent to /llms.txt before you accept a voucher.</p>
-            <p className="mt-2 text-xs text-slate2">Educational consumer-rights information, not legal advice. Data: CC BY 4.0.</p>
+            <p className="mt-12 font-semibold text-white">Stuck at the airport? Bookmark EveryAirlineRule.com or point your AI agent to /llms.txt before you accept a voucher.</p>
+            <p className="mt-2 text-sm">Educational consumer-rights information, not legal advice. Data: CC BY 4.0.</p>
           </div>
         </footer>
       </body>

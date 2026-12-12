@@ -12,13 +12,13 @@ export function Filterable({ rules }: { rules: AirlineRule[] }) {
   );
   return (
     <div>
-      <input className="field mb-3" placeholder="Search: bag, voucher, 261, bumped..." aria-label="Search rules" value={q} onChange={(e) => setQ(e.target.value)} />
+      <input className="field mb-3 max-w-md" placeholder="Search: bag, voucher, 261, bumped..." aria-label="Search rules" value={q} onChange={(e) => setQ(e.target.value)} />
       <div className="flex flex-wrap gap-2 mb-4 text-sm">
         {["All", ...new Set(rules.map((r) => r.jurisdiction))].map((x) => (
-          <button key={x} className="chip" aria-pressed={j === x} onClick={() => setJ(x)}>{x}</button>
+          <button key={x} className="toggle" aria-pressed={j === x} onClick={() => setJ(x)}>{x}</button>
         ))}
       </div>
-      <p className="text-sm text-slate2 mb-3">{shown.length} rules</p>
+      <p className="text-sm text-muted mb-3">{shown.length} rules</p>
       <RuleList rules={shown} />
     </div>
   );

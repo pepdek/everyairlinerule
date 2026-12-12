@@ -9,16 +9,16 @@ const Block = ({ title, items }: { title: string; items: string[] }) => (
 export function Playbook({ r }: { r: AirlineRule }) {
   return (
     <article className="max-w-2xl">
-      <p className="text-sm text-slate2">{r.jurisdiction} · <Link className="u" href={`/topics/${r.topicSlug}`}>{r.topicName}</Link></p>
-      <h1 className="mt-1">{r.title}</h1>
-      <p className="text-3xl font-extrabold mt-3">{r.headlineNumber}</p>
-      <p className="mt-3 text-lg">{r.plainEnglishSummary}</p>
+      <h1>{r.title}</h1>
+      <p className="figure text-2xl sm:text-3xl mt-6">{r.headlineNumber}</p>
+      <p className="mt-4 text-lg">{r.plainEnglishSummary}</p>
+      <p className="mt-2 text-muted">A {r.jurisdiction} rule, filed under <Link className="u" href={`/topics/${r.topicSlug}`}>{r.topicName}</Link>.</p>
       <Block title="What you can claim" items={r.whatYouCanClaim} />
       <Block title="What not to do" items={r.whatNotToDo} />
       <Block title="Done by you" items={r.doneByYou} />
       <h2>Done by your agent</h2><pre className="box">{r.doneByAgentPrompt}</pre>
       {r.effectiveNote && <><h2>Effective-date note</h2><p>{r.effectiveNote}</p></>}
-      <p className="card mt-6 text-sm">Source: <a className="u" href={r.sourceUrl}>{r.sourceCitation}</a><br />Last verified: {r.lastVerified} · <a className="u" href={`${hrefFor(r)}.md`}>Markdown version</a></p>
+      <p className="panel mt-8 text-sm">Source: <a className="u" href={r.sourceUrl}>{r.sourceCitation}</a><br />Last verified: {r.lastVerified}<br /><a className="u" href={`${hrefFor(r)}.md`}>Markdown version</a></p>
       <Offer />
     </article>
   );
