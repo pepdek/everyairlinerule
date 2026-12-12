@@ -2,10 +2,8 @@
 
 ## Hero Section (Above the Fold — One Idea, Hard Numbers)
 - No eyebrow or badge above the headline (see DESIGN.md).
-- **H1 Headline (5th-grade clarity + numbers):**
-  `Airlines hand out $50 vouchers when federal law owes you cash.`
-- **Subheadline:**
-  `Canceled flight? 3+ hour domestic delay? Bumped or lost bag? Check the exact refund clock, cash rule, and legal citation for your flight in 30 seconds.`
+- **H1 Headline:** `Every airline rule in the book.`
+- **Subheadline:** `All [count] ways to get your money back from every airline in the US ([n]), EU ([n]) and UK ([n]), every rule. Each with what it actually owes, its deadline and the law it comes from. [n] close in the first 8 days.`
 - **Interactive Try-Before-You-Pay Widget (`Check My Flight`):**
   - Step 1: **What happened?**
     - `[Flight canceled]`

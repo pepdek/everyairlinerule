@@ -6,7 +6,7 @@
 
 **Type:** B612 (headings, controls, figures) was drawn for Airbus cockpit screens. Source Serif 4 (body) reads like the printed rulebook.
 
-**Highlight:** a pen strike through the airline's offer. Used twice on the home page, nowhere else.
+**Highlight:** a pen strike through the airline's offer. Used once, on the home page.
 
 **Contrast:** `npm run contrast` checks every pair.
 

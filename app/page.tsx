@@ -4,11 +4,21 @@ import { PayChart } from "@/components/PayChart";
 import { Filterable } from "@/components/Filterable";
 import { rules } from "@/lib/rules";
 
+// Rules labelled "US & International" count toward each place they apply.
+const shared = rules.filter((r) => r.jurisdiction === "US & International");
+const inUS = rules.filter((r) => r.jurisdiction === "US DOT").length + shared.filter((r) => r.slug !== "regulator-complaint-eu-uk").length;
+const inEU = rules.filter((r) => r.jurisdiction === "EU261").length + shared.length;
+const inUK = rules.filter((r) => r.jurisdiction === "UK261").length + shared.length;
+
+// Money can be lost within 8 days: by accepting an offer, or by missing a 24-hour or 7-day limit.
+const closeEarly = ["24-hour-rule", "voucher-instead-of-cash", "voluntary-bumping-deal", "involuntary-bumping-compensation",
+  "rebooking-rights", "lost-or-damaged-bag", "damaged-bag-wear-and-tear"].filter((slug) => rules.some((r) => r.slug === slug)).length;
+
 export default function Home() {
   return (
     <>
-      <h1 className="max-w-4xl sm:!text-6xl">Airlines hand out <s className="struck">$50 vouchers</s> when federal law owes you cash.</h1>
-      <p className="mt-5 mb-8 max-w-xl text-lg text-muted">Canceled, delayed 3 hours or more, bumped, or missing a bag? Get the refund clock, the cash rule and the legal citation for your flight in about 30 seconds. Updated for 2026 U.S. DOT and EU261 rules.</p>
+      <h1 className="max-w-4xl sm:!text-6xl">Every airline rule in the book.</h1>
+      <p className="mt-5 mb-8 max-w-2xl text-lg text-muted">All {rules.length} ways to get your money back from every airline in the US ({inUS}), EU ({inEU}) and UK ({inUK}), every rule. Each with what it actually owes, its deadline and the law it comes from. {closeEarly} close in the first 8 days.</p>
       <PayChart />
       <Deadlines />
       <h2>Check your flight</h2>
