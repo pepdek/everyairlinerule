@@ -10,6 +10,10 @@
 
 **Contrast:** `npm run contrast` checks every pair.
 
+**Brief override (2026-12-12):** the owner asked for the utility of everytaxbreak.com: a simple chart, filter
+buttons with thin borders, and a ruled table. Thin lines and light button borders are allowed for those (rules 5 and 7
+for button edges only; labels carry the contrast). Colours and fonts stay ours.
+
 ---
 
 ## House rules

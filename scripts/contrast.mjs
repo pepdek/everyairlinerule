@@ -7,7 +7,7 @@ const lum = (h) => [1, 3, 5].map((i) => parseInt(h.slice(i, i + 2), 16) / 255)
   .map((v) => (v <= 0.04045 ? v / 12.92 : ((v + 0.055) / 1.055) ** 2.4))
   .reduce((a, v, i) => a + v * [0.2126, 0.7152, 0.0722][i], 0);
 const ratio = (a, b) => { const [x, y] = [lum(c[a]), lum(c[b])].sort((p, q) => q - p); return (x + 0.05) / (y + 0.05); };
-const pairs = [["ink", "white", 4.5], ["ink", "panel", 4.5], ["muted", "white", 4.5], ["muted", "panel", 4.5],
+const pairs = [["ink", "white", 4.5], ["ink", "panel", 4.5], ["muted", "white", 4.5], ["muted", "panel", 4.5], ["muted", "ground", 4.5], ["ink", "ground", 4.5],
   ["white", "signal", 4.5], ["white", "signal-deep", 4.5], ["white", "ink", 4.5], ["night-text", "ink", 4.5],
   ["edge", "white", 3], ["edge", "panel", 3], ["signal", "white", 3], ["signal", "panel", 3]];
 let bad = 0;

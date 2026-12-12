@@ -29,7 +29,9 @@
 - **Card Title:** `Cash Claim & DOT Escalation Pack`
 - **Price:** `$19` `once` (`No subscription. Instant access.`)
 - **What Happens Next (Marc Lou Principle #28):**
-  - `1. Pre-filled Cash Refund / EU261 Demand Letter citing the exact CFR or EU regulation for your flight`
+  - `1. One demand letter for everyone on the booking, citing the regulation for the flight`
+  - `Ready replies for when the airline says no`
+  - `30-day money-back guarantee`
   - `2. Where to send it: written-claim routine, regulator links and card-dispute route`
   - `3. Step-by-step DOT / national regulator filing checklist`
   - `4. Copy-paste AI Agent prompt to organize your PNR, receipts, and timestamps into a 1-page timeline`
