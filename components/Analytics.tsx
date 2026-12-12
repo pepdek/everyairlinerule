@@ -3,7 +3,7 @@ import Script from "next/script";
 import { useEffect } from "react";
 import { track } from "@/lib/analytics";
 
-const ID = process.env.NEXT_PUBLIC_GA_ID;
+const ID = process.env.NEXT_PUBLIC_GA_ID || "G-KWSZT8L4NP"; // public id, safe in code
 // EEA, UK and Switzerland: no analytics cookies without consent. There is no banner, so they stay off there.
 const NO_COOKIES = "AT BE BG HR CY CZ DK EE FI FR DE GR HU IE IT LV LT LU MT NL PL PT RO SK SI ES SE IS LI NO GB CH".split(" ");
 
@@ -17,7 +17,7 @@ export function Analytics() {
     document.addEventListener("click", click);
     return () => document.removeEventListener("click", click);
   }, []);
-  if (!/^G-[A-Z0-9]+$/.test(ID ?? "")) return null;
+  if (process.env.NODE_ENV !== "production" || !/^G-[A-Z0-9]+$/.test(ID)) return null;
   return (
     <>
       <Script id="ga-init" strategy="afterInteractive">{`
