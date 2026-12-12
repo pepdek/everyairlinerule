@@ -1,0 +1,13 @@
+@import "tailwindcss";
+@theme { --color-ink: #0a0a0a; --color-slate2: #4b5563; --color-line: #e5e7eb; --color-cta: #ea580c; }
+body { background: #fff; color: var(--color-ink); }
+h1 { font-size: 2.25rem; line-height: 1.15; font-weight: 800; letter-spacing: -0.02em; }
+h2 { font-size: 1.35rem; font-weight: 700; margin-top: 2rem; margin-bottom: .75rem; }
+.card { border: 1px solid var(--color-line); border-radius: 12px; padding: 1rem; }
+.cta { display: inline-block; background: var(--color-cta); color: #0a0a0a; font-weight: 800; border-radius: 10px; padding: .85rem 1.25rem; }
+.chip { border: 1px solid var(--color-line); border-radius: 999px; padding: .5rem .9rem; text-align: left; cursor: pointer; }
+.chip[aria-pressed="true"] { border-color: #0a0a0a; background: #0a0a0a; color: #fff; }
+.field { border: 1px solid var(--color-line); border-radius: 8px; padding: .5rem .75rem; width: 100%; }
+a.u, .prose a { text-decoration: underline; text-underline-offset: 3px; }
+ul.b { list-style: disc; padding-left: 1.25rem; }
+pre.box { white-space: pre-wrap; border: 1px solid var(--color-line); border-radius: 12px; padding: 1rem; font-size: .85rem; }

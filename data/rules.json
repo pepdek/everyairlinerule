@@ -1,0 +1,1055 @@
+[
+  {
+    "slug": "canceled-flight-cash-refund",
+    "title": "Canceled flight: cash refund",
+    "topicSlug": "cancellations-changes",
+    "topicName": "Canceled & significantly changed flights",
+    "clockSlug": "refund-clock",
+    "isSpecialCase": false,
+    "jurisdiction": "US DOT",
+    "headlineNumber": "7 business days by card / 20 calendar days otherwise",
+    "plainEnglishSummary": "If your flight to, from or within the U.S. is canceled and you do not take the rebooking or voucher, you get your money back. This applies to nonrefundable tickets too, whatever the reason for the cancellation.",
+    "whatYouCanClaim": [
+      "Full airfare, taxes and unused add-on fees for the part you did not fly",
+      "Money back to the original form of payment"
+    ],
+    "whatNotToDo": [
+      "Do not accept a travel credit if you want cash",
+      "Do not take the rebooked flight if you want a refund"
+    ],
+    "doneByYou": [
+      "Screenshot the cancellation notice",
+      "Decline the voucher and rebooking in writing",
+      "Ask for a refund to your original payment"
+    ],
+    "doneByAgentPrompt": "Help me with: Canceled flight: cash refund. Use https://everyairlinerule.com/rules/canceled-flight-cash-refund.md (rule: 14 CFR 260.2, 260.6). Ask me for my flight number, date, route, ticket price, how I paid and what the airline offered. Check whether I meet each condition, say plainly if I do not, then draft a short written claim and a dated timeline. Do not send anything or accept any offer without my approval.",
+    "sourceCitation": "14 CFR 260.2, 260.6",
+    "sourceUrl": "https://www.law.cornell.edu/cfr/text/14/260.6",
+    "lastVerified": "2026-12-12",
+    "effectiveNote": "DOT is not enforcing the refund rule for flights that are only renumbered (rebooked on the new number with no significant change) until July 7, 2027."
+  },
+  {
+    "slug": "significant-schedule-change-refund",
+    "title": "Big schedule change: cash refund",
+    "topicSlug": "cancellations-changes",
+    "topicName": "Canceled & significantly changed flights",
+    "clockSlug": "refund-clock",
+    "isSpecialCase": false,
+    "jurisdiction": "US DOT",
+    "headlineNumber": "3h+ domestic / 6h+ intl",
+    "plainEnglishSummary": "A departure moved 3+ hours earlier or arrival 3+ hours later (6+ hours for international) lets you reject the trip and get a refund. So do a new airport, an added connection or a lower cabin.",
+    "whatYouCanClaim": [
+      "Refund of the unused ticket, taxes and add-on fees if you do not fly"
+    ],
+    "whatNotToDo": [
+      "Do not tap Accept on the new itinerary",
+      "Do not check in for the changed flight if you want a refund"
+    ],
+    "doneByYou": [
+      "Save the old and new itineraries",
+      "Tell the airline in writing that you reject the change"
+    ],
+    "doneByAgentPrompt": "Help me with: Big schedule change: cash refund. Use https://everyairlinerule.com/rules/significant-schedule-change-refund.md (rule: 14 CFR 260.2, 260.6). Ask me for my flight number, date, route, ticket price, how I paid and what the airline offered. Check whether I meet each condition, say plainly if I do not, then draft a short written claim and a dated timeline. Do not send anything or accept any offer without my approval.",
+    "sourceCitation": "14 CFR 260.2, 260.6",
+    "sourceUrl": "https://www.law.cornell.edu/cfr/text/14/260.2",
+    "lastVerified": "2026-12-12"
+  },
+  {
+    "slug": "tarmac-delay-limits",
+    "title": "Stuck on the tarmac",
+    "topicSlug": "delays-and-tarmac",
+    "topicName": "Flight delays & tarmac waits",
+    "clockSlug": "before-accepting-voucher",
+    "isSpecialCase": false,
+    "jurisdiction": "US DOT",
+    "headlineNumber": "3h domestic / 4h intl",
+    "plainEnglishSummary": "At U.S. airports, airlines must give you a chance to get off before 3 hours (domestic) or 4 hours (international). Safety, security and air traffic control exceptions apply.",
+    "whatYouCanClaim": [
+      "Food and water within 2 hours",
+      "Working toilets and medical care if needed",
+      "A status update once the delay passes 30 minutes"
+    ],
+    "whatNotToDo": [
+      "Do not assume this rule pays cash. It does not set a payment to you"
+    ],
+    "doneByYou": [
+      "Note the time the door closed or the plane landed",
+      "Note when food and water arrived"
+    ],
+    "doneByAgentPrompt": "Help me with: Stuck on the tarmac. Use https://everyairlinerule.com/rules/tarmac-delay-limits.md (rule: 14 CFR 259.4). Ask me for my flight number, date, route, ticket price, how I paid and what the airline offered. Check whether I meet each condition, say plainly if I do not, then draft a short written claim and a dated timeline. Do not send anything or accept any offer without my approval.",
+    "sourceCitation": "14 CFR 259.4",
+    "sourceUrl": "https://www.law.cornell.edu/cfr/text/14/259.4",
+    "lastVerified": "2026-12-12"
+  },
+  {
+    "slug": "us-delay-meals-hotels",
+    "title": "Meals and hotels during a U.S. delay",
+    "topicSlug": "delays-and-tarmac",
+    "topicName": "Flight delays & tarmac waits",
+    "clockSlug": "before-accepting-voucher",
+    "isSpecialCase": false,
+    "jurisdiction": "US DOT",
+    "headlineNumber": "No federal cash for delays",
+    "plainEnglishSummary": "U.S. law does not make airlines pay you for a delay. Meals and hotels depend on each airline's own promises, usually only when the airline caused the delay.",
+    "whatYouCanClaim": [
+      "Whatever your airline promises in its customer service plan",
+      "A refund instead, if the delay is 3h+ (6h+ intl) and you do not fly"
+    ],
+    "whatNotToDo": [
+      "Do not leave without asking what the delay cause is",
+      "Do not throw away receipts"
+    ],
+    "doneByYou": [
+      "Check the airline's row on FlightRights.gov",
+      "Ask for meal or hotel vouchers at the desk"
+    ],
+    "doneByAgentPrompt": "Help me with: Meals and hotels during a U.S. delay. Use https://everyairlinerule.com/rules/us-delay-meals-hotels.md (rule: DOT airline commitments dashboard; 14 CFR 260.2). Ask me for my flight number, date, route, ticket price, how I paid and what the airline offered. Check whether I meet each condition, say plainly if I do not, then draft a short written claim and a dated timeline. Do not send anything or accept any offer without my approval.",
+    "sourceCitation": "DOT airline commitments dashboard; 14 CFR 260.2",
+    "sourceUrl": "https://www.flightrights.gov",
+    "lastVerified": "2026-12-12",
+    "effectiveNote": "A DOT reporting rule effective February 1, 2027 moves 10 delay causes out of the airline-caused category. Airline care promises may cover less after that. Refund rules are unchanged."
+  },
+  {
+    "slug": "involuntary-bumping-compensation",
+    "title": "Bumped from an oversold flight",
+    "topicSlug": "involuntary-bumping",
+    "topicName": "Involuntary bumping & oversales",
+    "clockSlug": "before-accepting-voucher",
+    "isSpecialCase": false,
+    "jurisdiction": "US DOT",
+    "headlineNumber": "Up to $2,150",
+    "plainEnglishSummary": "If you are bumped against your will, U.S. rules set cash pay based on your one-way fare and how late you arrive. Under 1 hour late: nothing. 1-2 hours (1-4 international from the U.S.): 200% of fare, up to $1,075. Later: 400%, up to $2,150.",
+    "whatYouCanClaim": [
+      "200% of one-way fare, up to $1,075",
+      "400% of one-way fare, up to $2,150",
+      "Refunds of unused add-on fees"
+    ],
+    "whatNotToDo": [
+      "Do not volunteer if you want the federal payment",
+      "Do not take flight credit without asking for the cash amount first"
+    ],
+    "doneByYou": [
+      "Ask for the written denied boarding notice",
+      "Ask to be paid by check or cash",
+      "Keep your boarding pass"
+    ],
+    "doneByAgentPrompt": "Help me with: Bumped from an oversold flight. Use https://everyairlinerule.com/rules/involuntary-bumping-compensation.md (rule: 14 CFR 250.5, 250.6). Ask me for my flight number, date, route, ticket price, how I paid and what the airline offered. Check whether I meet each condition, say plainly if I do not, then draft a short written claim and a dated timeline. Do not send anything or accept any offer without my approval.",
+    "sourceCitation": "14 CFR 250.5, 250.6",
+    "sourceUrl": "https://www.law.cornell.edu/cfr/text/14/250.5",
+    "lastVerified": "2026-12-12",
+    "effectiveNote": "Exceptions include late check-in, smaller replacement aircraft and arrival within 1 hour. Dollar limits are reviewed every two years."
+  },
+  {
+    "slug": "voluntary-bumping-deal",
+    "title": "Volunteering to give up your seat",
+    "topicSlug": "voluntary-bumping",
+    "topicName": "Voluntary bumping & vouchers",
+    "clockSlug": "before-accepting-voucher",
+    "isSpecialCase": false,
+    "jurisdiction": "US DOT",
+    "headlineNumber": "No set minimum",
+    "plainEnglishSummary": "If you volunteer, the deal is whatever you agree to. There is no federal minimum or maximum, so negotiate before you say yes.",
+    "whatYouCanClaim": [
+      "Whatever you negotiate: cash-like value, confirmed new seat, meals, hotel"
+    ],
+    "whatNotToDo": [
+      "Do not agree before you have a confirmed new flight",
+      "Do not accept a voucher without reading expiry and blackout terms"
+    ],
+    "doneByYou": [
+      "Ask for the offer in writing",
+      "Ask what you would get if they bumped you involuntarily"
+    ],
+    "doneByAgentPrompt": "Help me with: Volunteering to give up your seat. Use https://everyairlinerule.com/rules/voluntary-bumping-deal.md (rule: 14 CFR 250.2b). Ask me for my flight number, date, route, ticket price, how I paid and what the airline offered. Check whether I meet each condition, say plainly if I do not, then draft a short written claim and a dated timeline. Do not send anything or accept any offer without my approval.",
+    "sourceCitation": "14 CFR 250.2b",
+    "sourceUrl": "https://www.law.cornell.edu/cfr/text/14/250.5",
+    "lastVerified": "2026-12-12"
+  },
+  {
+    "slug": "delayed-bag-fee-refund",
+    "title": "Late checked bag: fee refund",
+    "topicSlug": "baggage-claims",
+    "topicName": "Delayed, lost & damaged bags",
+    "clockSlug": "bag-fee-window",
+    "isSpecialCase": false,
+    "jurisdiction": "US DOT",
+    "headlineNumber": "12h domestic / 15-30h intl",
+    "plainEnglishSummary": "You get your bag fee back if your bag is more than 12 hours late (domestic), 15 hours (international flight of 12 hours or less) or 30 hours (international flight over 12 hours). You must file a Mishandled Baggage Report.",
+    "whatYouCanClaim": [
+      "Refund of the checked bag fee",
+      "Same refund if the bag is declared lost"
+    ],
+    "whatNotToDo": [
+      "Do not leave the airport without filing a report",
+      "Do not assume the refund starts without a report"
+    ],
+    "doneByYou": [
+      "File the report with the airline that flew your last flight",
+      "Record when you got off the plane and when you got the bag"
+    ],
+    "doneByAgentPrompt": "Help me with: Late checked bag: fee refund. Use https://everyairlinerule.com/rules/delayed-bag-fee-refund.md (rule: 14 CFR 260.2, 260.5). Ask me for my flight number, date, route, ticket price, how I paid and what the airline offered. Check whether I meet each condition, say plainly if I do not, then draft a short written claim and a dated timeline. Do not send anything or accept any offer without my approval.",
+    "sourceCitation": "14 CFR 260.2, 260.5",
+    "sourceUrl": "https://www.law.cornell.edu/cfr/text/14/260.5",
+    "lastVerified": "2026-12-12"
+  },
+  {
+    "slug": "delayed-bag-expenses",
+    "title": "Late bag: buy essentials, claim it back",
+    "topicSlug": "baggage-claims",
+    "topicName": "Delayed, lost & damaged bags",
+    "clockSlug": "at-baggage-office",
+    "isSpecialCase": false,
+    "jurisdiction": "US & International",
+    "headlineNumber": "$4,700 U.S. / 1,519 SDR intl",
+    "plainEnglishSummary": "Airlines must repay reasonable, real expenses while your bag is missing. DOT says they cannot set an arbitrary daily cap. Total liability is limited.",
+    "whatYouCanClaim": [
+      "Reasonable toiletries, clothes and other essentials",
+      "Up to $4,700 per passenger on U.S. domestic trips",
+      "Up to 1,519 SDR on international trips under the Montreal Convention"
+    ],
+    "whatNotToDo": [
+      "Do not buy luxury replacements",
+      "Do not miss the 21-day written claim limit on international trips"
+    ],
+    "doneByYou": [
+      "Keep every receipt",
+      "Claim in writing within 21 days of getting the bag back (international)"
+    ],
+    "doneByAgentPrompt": "Help me with: Late bag: buy essentials, claim it back. Use https://everyairlinerule.com/rules/delayed-bag-expenses.md (rule: 14 CFR Part 254; Montreal Convention art. 19, 22, 31). Ask me for my flight number, date, route, ticket price, how I paid and what the airline offered. Check whether I meet each condition, say plainly if I do not, then draft a short written claim and a dated timeline. Do not send anything or accept any offer without my approval.",
+    "sourceCitation": "14 CFR Part 254; Montreal Convention art. 19, 22, 31",
+    "sourceUrl": "https://www.transportation.gov/lost-delayed-or-damaged-baggage",
+    "lastVerified": "2026-12-12"
+  },
+  {
+    "slug": "lost-or-damaged-bag",
+    "title": "Lost or damaged bag",
+    "topicSlug": "baggage-claims",
+    "topicName": "Delayed, lost & damaged bags",
+    "clockSlug": "at-baggage-office",
+    "isSpecialCase": false,
+    "jurisdiction": "US & International",
+    "headlineNumber": "7 days to report damage (intl)",
+    "plainEnglishSummary": "Airlines owe you for lost or damaged bags and contents, minus depreciation, up to a limit. On international trips, damage must be reported in writing within 7 days of getting the bag.",
+    "whatYouCanClaim": [
+      "Value of contents and bag, up to $4,700 domestic or 1,519 SDR international",
+      "Checked bag fee refund if the bag is lost"
+    ],
+    "whatNotToDo": [
+      "Do not walk away from a damaged bag without reporting it",
+      "Do not inflate values"
+    ],
+    "doneByYou": [
+      "Photograph the damage at the airport",
+      "File the report, then a written claim",
+      "List contents with proof of value"
+    ],
+    "doneByAgentPrompt": "Help me with: Lost or damaged bag. Use https://everyairlinerule.com/rules/lost-or-damaged-bag.md (rule: Montreal Convention art. 17, 22, 31; 14 CFR Part 254). Ask me for my flight number, date, route, ticket price, how I paid and what the airline offered. Check whether I meet each condition, say plainly if I do not, then draft a short written claim and a dated timeline. Do not send anything or accept any offer without my approval.",
+    "sourceCitation": "Montreal Convention art. 17, 22, 31; 14 CFR Part 254",
+    "sourceUrl": "https://www.transportation.gov/lost-delayed-or-damaged-baggage",
+    "lastVerified": "2026-12-12"
+  },
+  {
+    "slug": "unused-ancillary-fee-refund",
+    "title": "Paid for an extra you did not get",
+    "topicSlug": "ancillary-fees",
+    "topicName": "Ancillary & add-on fee refunds",
+    "clockSlug": "refund-clock",
+    "isSpecialCase": false,
+    "jurisdiction": "US DOT",
+    "headlineNumber": "7 business days by card / 20 calendar days otherwise",
+    "plainEnglishSummary": "Seat fees, Wi-Fi and other extras must be refunded if the airline does not deliver them and it is not your fault.",
+    "whatYouCanClaim": [
+      "Refund of the fee for the service you did not get"
+    ],
+    "whatNotToDo": [
+      "Do not let the fee turn into a credit unless you want one"
+    ],
+    "doneByYou": [
+      "Note what failed and when",
+      "Tell the operating airline; your notice counts as a refund request"
+    ],
+    "doneByAgentPrompt": "Help me with: Paid for an extra you did not get. Use https://everyairlinerule.com/rules/unused-ancillary-fee-refund.md (rule: 14 CFR 260.4). Ask me for my flight number, date, route, ticket price, how I paid and what the airline offered. Check whether I meet each condition, say plainly if I do not, then draft a short written claim and a dated timeline. Do not send anything or accept any offer without my approval.",
+    "sourceCitation": "14 CFR 260.4",
+    "sourceUrl": "https://www.law.cornell.edu/cfr/text/14/260.4",
+    "lastVerified": "2026-12-12"
+  },
+  {
+    "slug": "rebooking-rights",
+    "title": "Rebooking after a cancellation",
+    "topicSlug": "rebooking-rerouting",
+    "topicName": "Rebooking & rerouting rights",
+    "clockSlug": "before-accepting-voucher",
+    "isSpecialCase": false,
+    "jurisdiction": "US DOT",
+    "headlineNumber": "Refund or rebook: you choose",
+    "plainEnglishSummary": "U.S. law protects your refund. It does not force an airline to put you on another carrier. Rebooking terms come from the airline's own promises.",
+    "whatYouCanClaim": [
+      "A refund if you do not accept the new flight",
+      "Whatever rebooking your airline has committed to"
+    ],
+    "whatNotToDo": [
+      "Do not accept the first auto-rebooking before checking other flights",
+      "Do not cancel the booking yourself before the airline's change shows"
+    ],
+    "doneByYou": [
+      "Search other flights first",
+      "Ask the agent for partner airline options",
+      "Check FlightRights.gov"
+    ],
+    "doneByAgentPrompt": "Help me with: Rebooking after a cancellation. Use https://everyairlinerule.com/rules/rebooking-rights.md (rule: 14 CFR 260.6; DOT airline commitments dashboard). Ask me for my flight number, date, route, ticket price, how I paid and what the airline offered. Check whether I meet each condition, say plainly if I do not, then draft a short written claim and a dated timeline. Do not send anything or accept any offer without my approval.",
+    "sourceCitation": "14 CFR 260.6; DOT airline commitments dashboard",
+    "sourceUrl": "https://www.transportation.gov/individuals/aviation-consumer-protection/refunds",
+    "lastVerified": "2026-12-12"
+  },
+  {
+    "slug": "24-hour-rule",
+    "title": "The 24-hour rule",
+    "topicSlug": "24-hour-rule",
+    "topicName": "24-hour hold & cancellation rule",
+    "clockSlug": "24-hour-window",
+    "isSpecialCase": false,
+    "jurisdiction": "US DOT",
+    "headlineNumber": "24 hours",
+    "plainEnglishSummary": "If you book 7 or more days before departure, the airline must either hold the fare for 24 hours without payment or let you cancel for a full refund within 24 hours. It only has to offer one of the two.",
+    "whatYouCanClaim": [
+      "Full refund within 24 hours, or a free 24-hour hold, depending on the airline"
+    ],
+    "whatNotToDo": [
+      "Do not assume changes are free. The rule does not require that",
+      "Do not assume an OTA follows the same rule"
+    ],
+    "doneByYou": [
+      "Check which option your airline uses",
+      "Cancel online and screenshot the time"
+    ],
+    "doneByAgentPrompt": "Help me with: The 24-hour rule. Use https://everyairlinerule.com/rules/24-hour-rule.md (rule: 14 CFR 259.5(b)(4)). Ask me for my flight number, date, route, ticket price, how I paid and what the airline offered. Check whether I meet each condition, say plainly if I do not, then draft a short written claim and a dated timeline. Do not send anything or accept any offer without my approval.",
+    "sourceCitation": "14 CFR 259.5(b)(4)",
+    "sourceUrl": "https://www.law.cornell.edu/cfr/text/14/259.5",
+    "lastVerified": "2026-12-12"
+  },
+  {
+    "slug": "cabin-downgrade",
+    "title": "Moved to a lower cabin",
+    "topicSlug": "downgrades",
+    "topicName": "Cabin & seat downgrades",
+    "clockSlug": "refund-clock",
+    "isSpecialCase": false,
+    "jurisdiction": "US DOT",
+    "headlineNumber": "Refund the difference",
+    "plainEnglishSummary": "If you are downgraded and do not fly, you get a full refund. If you do fly, DOT says the airline must refund the fare difference.",
+    "whatYouCanClaim": [
+      "Full refund if you decline to travel",
+      "Fare difference if you fly in the lower cabin"
+    ],
+    "whatNotToDo": [
+      "Do not accept miles or a voucher if you want money"
+    ],
+    "doneByYou": [
+      "Keep both boarding passes or seat maps",
+      "Ask for the fare difference in writing"
+    ],
+    "doneByAgentPrompt": "Help me with: Moved to a lower cabin. Use https://everyairlinerule.com/rules/cabin-downgrade.md (rule: 14 CFR 260.2, 260.6). Ask me for my flight number, date, route, ticket price, how I paid and what the airline offered. Check whether I meet each condition, say plainly if I do not, then draft a short written claim and a dated timeline. Do not send anything or accept any offer without my approval.",
+    "sourceCitation": "14 CFR 260.2, 260.6",
+    "sourceUrl": "https://www.transportation.gov/individuals/aviation-consumer-protection/refunds",
+    "lastVerified": "2026-12-12"
+  },
+  {
+    "slug": "eu261-compensation",
+    "title": "EU261 cash compensation",
+    "topicSlug": "eu261-international",
+    "topicName": "EU261 & international compensation",
+    "clockSlug": "carrier-claim-window",
+    "isSpecialCase": false,
+    "jurisdiction": "EU261",
+    "headlineNumber": "Up to €600",
+    "plainEnglishSummary": "Flights leaving the EU on any airline, or arriving in the EU on an EU airline, pay fixed cash for cancellations on short notice, denied boarding, or arrival 3+ hours late. Extraordinary circumstances are an exception for delays and cancellations.",
+    "whatYouCanClaim": [
+      "€250 up to 1,500 km",
+      "€400 for 1,500-3,500 km and longer flights within the EU",
+      "€600 for other flights over 3,500 km",
+      "Halved if rerouting arrives within 2, 3 or 4 hours (by distance band)"
+    ],
+    "whatNotToDo": [
+      "Do not sign for a voucher if you want cash",
+      "Do not accept 'operational reasons' as a full answer"
+    ],
+    "doneByYou": [
+      "Note the actual arrival time at your final destination",
+      "Claim from the airline that operated the flight"
+    ],
+    "doneByAgentPrompt": "Help me with: EU261 cash compensation. Use https://everyairlinerule.com/rules/eu261-compensation.md (rule: Regulation (EC) No 261/2004 art. 5, 6, 7; CJEU C-402/07 (Sturgeon) for delays). Ask me for my flight number, date, route, ticket price, how I paid and what the airline offered. Check whether I meet each condition, say plainly if I do not, then draft a short written claim and a dated timeline. Do not send anything or accept any offer without my approval.",
+    "sourceCitation": "Regulation (EC) No 261/2004 art. 5, 6, 7; CJEU C-402/07 (Sturgeon) for delays",
+    "sourceUrl": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32004R0261",
+    "lastVerified": "2026-12-12",
+    "effectiveNote": "Regulation (EU) 2026/2202 amends EU261 and applies from 23 October 2027. Flights before then follow the current rules."
+  },
+  {
+    "slug": "eu261-care-and-rerouting",
+    "title": "EU261 care, rerouting and refunds",
+    "topicSlug": "eu261-international",
+    "topicName": "EU261 & international compensation",
+    "clockSlug": "before-accepting-voucher",
+    "isSpecialCase": false,
+    "jurisdiction": "EU261",
+    "headlineNumber": "Meals from 2-4 hours",
+    "plainEnglishSummary": "During long waits the airline owes meals, calls and, if needed, a hotel. This applies even when the cause is out of its control. From 5 hours late you may give up and get a refund.",
+    "whatYouCanClaim": [
+      "Meals and refreshments from 2, 3 or 4 hours (by distance)",
+      "Hotel and transport for overnight waits",
+      "Refund within 7 days or rerouting"
+    ],
+    "whatNotToDo": [
+      "Do not buy costly meals or rooms; keep claims reasonable"
+    ],
+    "doneByYou": [
+      "Ask the airline for care first",
+      "Keep receipts if you pay yourself"
+    ],
+    "doneByAgentPrompt": "Help me with: EU261 care, rerouting and refunds. Use https://everyairlinerule.com/rules/eu261-care-and-rerouting.md (rule: Regulation (EC) No 261/2004 art. 6, 8, 9). Ask me for my flight number, date, route, ticket price, how I paid and what the airline offered. Check whether I meet each condition, say plainly if I do not, then draft a short written claim and a dated timeline. Do not send anything or accept any offer without my approval.",
+    "sourceCitation": "Regulation (EC) No 261/2004 art. 6, 8, 9",
+    "sourceUrl": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32004R0261",
+    "lastVerified": "2026-12-12",
+    "effectiveNote": "Regulation (EU) 2026/2202 amends EU261 and applies from 23 October 2027. Flights before then follow the current rules."
+  },
+  {
+    "slug": "uk261-compensation",
+    "title": "UK261 compensation",
+    "topicSlug": "eu261-international",
+    "topicName": "EU261 & international compensation",
+    "clockSlug": "carrier-claim-window",
+    "isSpecialCase": false,
+    "jurisdiction": "UK261",
+    "headlineNumber": "Up to £520",
+    "plainEnglishSummary": "Flights leaving the UK on any airline, or arriving in the UK on a UK or EU airline, follow UK261. It mirrors EU261 with amounts in pounds.",
+    "whatYouCanClaim": [
+      "£220 under 1,500 km",
+      "£350 for 1,500-3,500 km",
+      "£520 above that, subject to reductions and exceptions"
+    ],
+    "whatNotToDo": [
+      "Do not quote euro amounts for a UK261 claim"
+    ],
+    "doneByYou": [
+      "Claim from the operating airline in writing",
+      "In England and Wales the court time limit is 6 years; 5 in Scotland"
+    ],
+    "doneByAgentPrompt": "Help me with: UK261 compensation. Use https://everyairlinerule.com/rules/uk261-compensation.md (rule: Assimilated Regulation (EC) No 261/2004 (UK261)). Ask me for my flight number, date, route, ticket price, how I paid and what the airline offered. Check whether I meet each condition, say plainly if I do not, then draft a short written claim and a dated timeline. Do not send anything or accept any offer without my approval.",
+    "sourceCitation": "Assimilated Regulation (EC) No 261/2004 (UK261)",
+    "sourceUrl": "https://www.caa.co.uk/air-passengers/travel-problems-and-rights/flight-delays-and-cancellations/delays/",
+    "lastVerified": "2026-12-12"
+  },
+  {
+    "slug": "award-ticket-refunds",
+    "title": "Award tickets: miles back",
+    "topicSlug": "awards-and-codeshares",
+    "topicName": "Award tickets & codeshares",
+    "clockSlug": "refund-clock",
+    "isSpecialCase": false,
+    "jurisdiction": "US DOT",
+    "headlineNumber": "Original form of payment",
+    "plainEnglishSummary": "Refunds go back the way you paid. On an award ticket that means your miles and any cash taxes and fees.",
+    "whatYouCanClaim": [
+      "Miles redeposited",
+      "Cash taxes and fees returned"
+    ],
+    "whatNotToDo": [
+      "Do not accept a travel credit in place of your miles unless you want it"
+    ],
+    "doneByYou": [
+      "Screenshot your mileage balance before and after"
+    ],
+    "doneByAgentPrompt": "Help me with: Award tickets: miles back. Use https://everyairlinerule.com/rules/award-ticket-refunds.md (rule: 14 CFR 260.6; DOT refunds guidance). Ask me for my flight number, date, route, ticket price, how I paid and what the airline offered. Check whether I meet each condition, say plainly if I do not, then draft a short written claim and a dated timeline. Do not send anything or accept any offer without my approval.",
+    "sourceCitation": "14 CFR 260.6; DOT refunds guidance",
+    "sourceUrl": "https://www.transportation.gov/individuals/aviation-consumer-protection/refunds",
+    "lastVerified": "2026-12-12"
+  },
+  {
+    "slug": "ota-refunds",
+    "title": "Booked through an online travel agency",
+    "topicSlug": "otas-and-agents",
+    "topicName": "Online travel agencies (OTAs)",
+    "clockSlug": "refund-clock",
+    "isSpecialCase": false,
+    "jurisdiction": "US DOT",
+    "headlineNumber": "Check who charged your card",
+    "plainEnglishSummary": "If the agency is the merchant of record (its name is on your card statement), it must refund airfare when the airline cancels or significantly changes the flight. Bag and extra fees come from the airline.",
+    "whatYouCanClaim": [
+      "Airfare refund from the merchant of record",
+      "Bag and extra fee refunds from the airline"
+    ],
+    "whatNotToDo": [
+      "Do not accept an agency credit if you want cash",
+      "Do not assume the 24-hour airline rule applies to agency bookings"
+    ],
+    "doneByYou": [
+      "Find the merchant name on your statement",
+      "Send the same written request to agency and airline"
+    ],
+    "doneByAgentPrompt": "Help me with: Booked through an online travel agency. Use https://everyairlinerule.com/rules/ota-refunds.md (rule: 14 CFR 260.6(d)-(e), 399.80(l)). Ask me for my flight number, date, route, ticket price, how I paid and what the airline offered. Check whether I meet each condition, say plainly if I do not, then draft a short written claim and a dated timeline. Do not send anything or accept any offer without my approval.",
+    "sourceCitation": "14 CFR 260.6(d)-(e), 399.80(l)",
+    "sourceUrl": "https://www.transportation.gov/individuals/aviation-consumer-protection/refunds",
+    "lastVerified": "2026-12-12"
+  },
+  {
+    "slug": "dot-complaint",
+    "title": "File a DOT complaint",
+    "topicSlug": "escalation-complaints",
+    "topicName": "Escalation & regulatory complaints",
+    "clockSlug": "carrier-claim-window",
+    "isSpecialCase": false,
+    "jurisdiction": "US DOT",
+    "headlineNumber": "30-day reply / 60-day answer",
+    "plainEnglishSummary": "Airlines must acknowledge written complaints within 30 days and answer them within 60 days. You can also file with DOT, which forwards it to the airline.",
+    "whatYouCanClaim": [
+      "A written answer from the airline",
+      "A DOT record of the complaint"
+    ],
+    "whatNotToDo": [
+      "Do not file without your dates, flight numbers and documents",
+      "Do not expect DOT to act as your lawyer or set damages"
+    ],
+    "doneByYou": [
+      "Write to the airline first",
+      "File the DOT form and attach proof"
+    ],
+    "doneByAgentPrompt": "Help me with: File a DOT complaint. Use https://everyairlinerule.com/rules/dot-complaint.md (rule: 14 CFR 259.7). Ask me for my flight number, date, route, ticket price, how I paid and what the airline offered. Check whether I meet each condition, say plainly if I do not, then draft a short written claim and a dated timeline. Do not send anything or accept any offer without my approval.",
+    "sourceCitation": "14 CFR 259.7",
+    "sourceUrl": "https://www.transportation.gov/airconsumer/file-consumer-complaint",
+    "lastVerified": "2026-12-12"
+  },
+  {
+    "slug": "regulator-complaint-eu-uk",
+    "title": "Escalate an EU or UK claim",
+    "topicSlug": "escalation-complaints",
+    "topicName": "Escalation & regulatory complaints",
+    "clockSlug": "carrier-claim-window",
+    "isSpecialCase": false,
+    "jurisdiction": "US & International",
+    "headlineNumber": "Time limits vary",
+    "plainEnglishSummary": "If the airline refuses or goes quiet, go to the national enforcement body where the incident happened, an approved dispute scheme, or court. In the UK, check the CAA and ADR routes.",
+    "whatYouCanClaim": [
+      "A regulator or dispute-scheme review",
+      "Court claim within national time limits"
+    ],
+    "whatNotToDo": [
+      "Do not wait until the time limit is close"
+    ],
+    "doneByYou": [
+      "Keep your written claim and any reply",
+      "Find your national enforcement body"
+    ],
+    "doneByAgentPrompt": "Help me with: Escalate an EU or UK claim. Use https://everyairlinerule.com/rules/regulator-complaint-eu-uk.md (rule: Regulation (EC) No 261/2004 art. 16). Ask me for my flight number, date, route, ticket price, how I paid and what the airline offered. Check whether I meet each condition, say plainly if I do not, then draft a short written claim and a dated timeline. Do not send anything or accept any offer without my approval.",
+    "sourceCitation": "Regulation (EC) No 261/2004 art. 16",
+    "sourceUrl": "https://transport.ec.europa.eu/transport-themes/passenger-rights/national-enforcement-bodies-neb_en",
+    "lastVerified": "2026-12-12"
+  },
+  {
+    "slug": "credit-card-chargeback",
+    "title": "Dispute the charge with your card",
+    "topicSlug": "escalation-complaints",
+    "topicName": "Escalation & regulatory complaints",
+    "clockSlug": "carrier-claim-window",
+    "isSpecialCase": false,
+    "jurisdiction": "US DOT",
+    "headlineNumber": "60 days",
+    "plainEnglishSummary": "If you paid by credit card and did not get the service, you can dispute the charge in writing. The notice must reach your card issuer within 60 days of the first statement showing it.",
+    "whatYouCanClaim": [
+      "Reversal of a charge for a service not delivered"
+    ],
+    "whatNotToDo": [
+      "Do not wait for the airline past your 60 days",
+      "Do not dispute if you accepted a voucher for the same money"
+    ],
+    "doneByYou": [
+      "Write to the billing-dispute address",
+      "Attach the cancellation notice and your refund request"
+    ],
+    "doneByAgentPrompt": "Help me with: Dispute the charge with your card. Use https://everyairlinerule.com/rules/credit-card-chargeback.md (rule: Fair Credit Billing Act, 15 U.S.C. 1666; 12 CFR 1026.13). Ask me for my flight number, date, route, ticket price, how I paid and what the airline offered. Check whether I meet each condition, say plainly if I do not, then draft a short written claim and a dated timeline. Do not send anything or accept any offer without my approval.",
+    "sourceCitation": "Fair Credit Billing Act, 15 U.S.C. 1666; 12 CFR 1026.13",
+    "sourceUrl": "https://consumer.ftc.gov/articles/sample-letter-disputing-credit-and-debit-card-charges",
+    "lastVerified": "2026-12-12"
+  },
+  {
+    "slug": "travel-voucher-expiration",
+    "title": "Voucher and credit expiry",
+    "topicSlug": "cancellations-changes",
+    "topicName": "Canceled & significantly changed flights",
+    "clockSlug": "voucher-expiration",
+    "isSpecialCase": false,
+    "jurisdiction": "US DOT",
+    "headlineNumber": "5 years minimum (refund alternative)",
+    "plainEnglishSummary": "A voucher offered instead of a refund that you were owed must stay valid for at least 5 years, and the offer must say you can take a refund. Other goodwill or volunteer vouchers have no such minimum.",
+    "whatYouCanClaim": [
+      "A voucher valid 5+ years when offered in place of a refund",
+      "Disclosure of all material limits"
+    ],
+    "whatNotToDo": [
+      "Do not assume every voucher lasts 5 years"
+    ],
+    "doneByYou": [
+      "Save the voucher terms",
+      "Set a reminder before the expiry date"
+    ],
+    "doneByAgentPrompt": "Help me with: Voucher and credit expiry. Use https://everyairlinerule.com/rules/travel-voucher-expiration.md (rule: 14 CFR 260.6(c), 260.8). Ask me for my flight number, date, route, ticket price, how I paid and what the airline offered. Check whether I meet each condition, say plainly if I do not, then draft a short written claim and a dated timeline. Do not send anything or accept any offer without my approval.",
+    "sourceCitation": "14 CFR 260.6(c), 260.8",
+    "sourceUrl": "https://www.law.cornell.edu/cfr/text/14/260.6",
+    "lastVerified": "2026-12-12"
+  },
+  {
+    "slug": "voucher-instead-of-cash",
+    "title": "Offered a voucher instead of a refund",
+    "topicSlug": "cancellations-changes",
+    "topicName": "Canceled & significantly changed flights",
+    "clockSlug": "before-accepting-voucher",
+    "isSpecialCase": true,
+    "jurisdiction": "US DOT",
+    "headlineNumber": "7 business days by card / 20 calendar days otherwise",
+    "plainEnglishSummary": "When a refund is due, a voucher is only an option. The airline must tell you that you can take money instead. Say no to the voucher and ask for the refund.",
+    "whatYouCanClaim": [
+      "Refund to your original payment",
+      "If you want the voucher: at least 5 years of validity"
+    ],
+    "whatNotToDo": [
+      "Do not tap Accept credit",
+      "Do not ignore the offer and then fly the new flight if you want cash"
+    ],
+    "doneByYou": [
+      "Screenshot the offer",
+      "Reply: I decline the voucher and request a refund under 14 CFR Part 260"
+    ],
+    "doneByAgentPrompt": "Help me with: Offered a voucher instead of a refund. Use https://everyairlinerule.com/special-cases/voucher-instead-of-cash.md (rule: 14 CFR 260.6(c)). Ask me for my flight number, date, route, ticket price, how I paid and what the airline offered. Check whether I meet each condition, say plainly if I do not, then draft a short written claim and a dated timeline. Do not send anything or accept any offer without my approval.",
+    "sourceCitation": "14 CFR 260.6(c)",
+    "sourceUrl": "https://www.law.cornell.edu/cfr/text/14/260.6",
+    "lastVerified": "2026-12-12"
+  },
+  {
+    "slug": "rejected-rebooking-refund",
+    "title": "Rebooked, then decided not to fly",
+    "topicSlug": "rebooking-rerouting",
+    "topicName": "Rebooking & rerouting rights",
+    "clockSlug": "refund-clock",
+    "isSpecialCase": true,
+    "jurisdiction": "US DOT",
+    "headlineNumber": "7 business days by card / 20 calendar days otherwise",
+    "plainEnglishSummary": "After a cancellation or big change, an auto-rebooking does not end your refund right. Reject it, or do not fly it, and do not accept other compensation.",
+    "whatYouCanClaim": [
+      "Refund of the unused ticket and add-on fees"
+    ],
+    "whatNotToDo": [
+      "Do not board the rebooked flight",
+      "Do not accept miles or credit for the disruption if you want cash"
+    ],
+    "doneByYou": [
+      "Reject the rebooking in writing before departure",
+      "Save proof you did not fly"
+    ],
+    "doneByAgentPrompt": "Help me with: Rebooked, then decided not to fly. Use https://everyairlinerule.com/special-cases/rejected-rebooking-refund.md (rule: 14 CFR 260.6(a)). Ask me for my flight number, date, route, ticket price, how I paid and what the airline offered. Check whether I meet each condition, say plainly if I do not, then draft a short written claim and a dated timeline. Do not send anything or accept any offer without my approval.",
+    "sourceCitation": "14 CFR 260.6(a)",
+    "sourceUrl": "https://www.law.cornell.edu/cfr/text/14/260.6",
+    "lastVerified": "2026-12-12"
+  },
+  {
+    "slug": "schedule-change-threshold",
+    "title": "Schedule change vs. cancellation",
+    "topicSlug": "cancellations-changes",
+    "topicName": "Canceled & significantly changed flights",
+    "clockSlug": "refund-clock",
+    "isSpecialCase": true,
+    "jurisdiction": "US DOT",
+    "headlineNumber": "3h domestic / 6h intl",
+    "plainEnglishSummary": "A small retime does not count. The change must move departure earlier or arrival later by 3+ hours (6+ international), or change airports, add a connection or lower your cabin.",
+    "whatYouCanClaim": [
+      "Refund if a threshold is met and you do not fly"
+    ],
+    "whatNotToDo": [
+      "Do not count a 2h59m domestic change as significant"
+    ],
+    "doneByYou": [
+      "Compare original and new times on your receipt"
+    ],
+    "doneByAgentPrompt": "Help me with: Schedule change vs. cancellation. Use https://everyairlinerule.com/special-cases/schedule-change-threshold.md (rule: 14 CFR 260.2). Ask me for my flight number, date, route, ticket price, how I paid and what the airline offered. Check whether I meet each condition, say plainly if I do not, then draft a short written claim and a dated timeline. Do not send anything or accept any offer without my approval.",
+    "sourceCitation": "14 CFR 260.2",
+    "sourceUrl": "https://www.law.cornell.edu/cfr/text/14/260.2",
+    "lastVerified": "2026-12-12"
+  },
+  {
+    "slug": "weather-delay-vs-refund",
+    "title": "Weather or ATC delay",
+    "topicSlug": "delays-and-tarmac",
+    "topicName": "Flight delays & tarmac waits",
+    "clockSlug": "refund-clock",
+    "isSpecialCase": true,
+    "jurisdiction": "US DOT",
+    "headlineNumber": "3h+ / 6h+: refund still applies",
+    "plainEnglishSummary": "Weather does not erase your refund. If the flight is canceled or changed past the threshold and you do not travel, you get your money back. Weather usually does remove meals, hotels and EU261 cash.",
+    "whatYouCanClaim": [
+      "Refund if you do not fly",
+      "Care under EU261 or UK261 even in bad weather, where those apply"
+    ],
+    "whatNotToDo": [
+      "Do not accept 'weather, so no refund'"
+    ],
+    "doneByYou": [
+      "Ask for the delay cause in writing",
+      "Decline the new flight if you want a refund"
+    ],
+    "doneByAgentPrompt": "Help me with: Weather or ATC delay. Use https://everyairlinerule.com/special-cases/weather-delay-vs-refund.md (rule: 14 CFR 260.6; Regulation (EC) No 261/2004 art. 9). Ask me for my flight number, date, route, ticket price, how I paid and what the airline offered. Check whether I meet each condition, say plainly if I do not, then draft a short written claim and a dated timeline. Do not send anything or accept any offer without my approval.",
+    "sourceCitation": "14 CFR 260.6; Regulation (EC) No 261/2004 art. 9",
+    "sourceUrl": "https://www.transportation.gov/individuals/aviation-consumer-protection/refunds",
+    "lastVerified": "2026-12-12"
+  },
+  {
+    "slug": "eu261-extraordinary-circumstances",
+    "title": "EU261 'extraordinary circumstances' pushback",
+    "topicSlug": "eu261-international",
+    "topicName": "EU261 & international compensation",
+    "clockSlug": "carrier-claim-window",
+    "isSpecialCase": true,
+    "jurisdiction": "EU261",
+    "headlineNumber": "Airline must prove it",
+    "plainEnglishSummary": "The airline avoids compensation only if it proves an extraordinary cause that reasonable measures could not have avoided. Ordinary technical faults usually do not qualify.",
+    "whatYouCanClaim": [
+      "Compensation if the airline cannot prove the defense",
+      "Care and rerouting or refund either way"
+    ],
+    "whatNotToDo": [
+      "Do not drop the claim after one form-letter refusal"
+    ],
+    "doneByYou": [
+      "Ask which event, when, and what measures were taken",
+      "Escalate to the national enforcement body"
+    ],
+    "doneByAgentPrompt": "Help me with: EU261 'extraordinary circumstances' pushback. Use https://everyairlinerule.com/special-cases/eu261-extraordinary-circumstances.md (rule: Regulation (EC) No 261/2004 art. 5(3); CJEU C-549/07 (Wallentin-Hermann)). Ask me for my flight number, date, route, ticket price, how I paid and what the airline offered. Check whether I meet each condition, say plainly if I do not, then draft a short written claim and a dated timeline. Do not send anything or accept any offer without my approval.",
+    "sourceCitation": "Regulation (EC) No 261/2004 art. 5(3); CJEU C-549/07 (Wallentin-Hermann)",
+    "sourceUrl": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32004R0261",
+    "lastVerified": "2026-12-12",
+    "effectiveNote": "Regulation (EU) 2026/2202 amends EU261 and applies from 23 October 2027. Flights before then follow the current rules."
+  },
+  {
+    "slug": "us-eu-carrier-rule",
+    "title": "U.S.-Europe: which airline counts",
+    "topicSlug": "eu261-international",
+    "topicName": "EU261 & international compensation",
+    "clockSlug": "carrier-claim-window",
+    "isSpecialCase": true,
+    "jurisdiction": "EU261",
+    "headlineNumber": "Direction + airline",
+    "plainEnglishSummary": "EU to U.S.: any airline is covered. U.S. to EU: only EU airlines are covered. A U.S. airline flying you to Europe is outside EU261, though U.S. refund rules still apply.",
+    "whatYouCanClaim": [
+      "EU261 cash on covered flights",
+      "U.S. refunds on flights to or from the U.S."
+    ],
+    "whatNotToDo": [
+      "Do not go by the airline that sold the ticket; check who operated it"
+    ],
+    "doneByYou": [
+      "Find the 'operated by' line on your itinerary"
+    ],
+    "doneByAgentPrompt": "Help me with: U.S.-Europe: which airline counts. Use https://everyairlinerule.com/special-cases/us-eu-carrier-rule.md (rule: Regulation (EC) No 261/2004 art. 3). Ask me for my flight number, date, route, ticket price, how I paid and what the airline offered. Check whether I meet each condition, say plainly if I do not, then draft a short written claim and a dated timeline. Do not send anything or accept any offer without my approval.",
+    "sourceCitation": "Regulation (EC) No 261/2004 art. 3",
+    "sourceUrl": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32004R0261",
+    "lastVerified": "2026-12-12"
+  },
+  {
+    "slug": "bumping-vs-cancellation",
+    "title": "Bumped or canceled?",
+    "topicSlug": "involuntary-bumping",
+    "topicName": "Involuntary bumping & oversales",
+    "clockSlug": "before-accepting-voucher",
+    "isSpecialCase": true,
+    "jurisdiction": "US DOT",
+    "headlineNumber": "Bumped: up to $2,150",
+    "plainEnglishSummary": "Bumping means the flight leaves without you because it is oversold. That can pay cash. A cancellation means the flight does not run. In the U.S. that gives a refund, not bumping pay.",
+    "whatYouCanClaim": [
+      "Oversale: denied boarding compensation",
+      "Cancellation: refund if you do not fly"
+    ],
+    "whatNotToDo": [
+      "Do not ask for bumping pay on a canceled flight"
+    ],
+    "doneByYou": [
+      "Ask the agent: was this flight oversold?"
+    ],
+    "doneByAgentPrompt": "Help me with: Bumped or canceled?. Use https://everyairlinerule.com/special-cases/bumping-vs-cancellation.md (rule: 14 CFR 250.5, 260.6). Ask me for my flight number, date, route, ticket price, how I paid and what the airline offered. Check whether I meet each condition, say plainly if I do not, then draft a short written claim and a dated timeline. Do not send anything or accept any offer without my approval.",
+    "sourceCitation": "14 CFR 250.5, 260.6",
+    "sourceUrl": "https://www.law.cornell.edu/cfr/text/14/250.5",
+    "lastVerified": "2026-12-12"
+  },
+  {
+    "slug": "voluntary-bump-vouchers",
+    "title": "Voluntary bump voucher traps",
+    "topicSlug": "voluntary-bumping",
+    "topicName": "Voluntary bumping & vouchers",
+    "clockSlug": "voucher-expiration",
+    "isSpecialCase": true,
+    "jurisdiction": "US DOT",
+    "headlineNumber": "No federal expiry floor",
+    "plainEnglishSummary": "A volunteer voucher can have short expiry, blackout dates and no cash value. The 5-year rule for refund vouchers does not cover it.",
+    "whatYouCanClaim": [
+      "Exactly the terms you agreed to"
+    ],
+    "whatNotToDo": [
+      "Do not accept without seeing expiry, transfer and blackout rules"
+    ],
+    "doneByYou": [
+      "Get the terms in writing before giving up your seat"
+    ],
+    "doneByAgentPrompt": "Help me with: Voluntary bump voucher traps. Use https://everyairlinerule.com/special-cases/voluntary-bump-vouchers.md (rule: 14 CFR 250.2b). Ask me for my flight number, date, route, ticket price, how I paid and what the airline offered. Check whether I meet each condition, say plainly if I do not, then draft a short written claim and a dated timeline. Do not send anything or accept any offer without my approval.",
+    "sourceCitation": "14 CFR 250.2b",
+    "sourceUrl": "https://www.law.cornell.edu/cfr/text/14/250.5",
+    "lastVerified": "2026-12-12"
+  },
+  {
+    "slug": "delayed-vs-lost-bag",
+    "title": "Delayed bag vs. lost bag",
+    "topicSlug": "baggage-claims",
+    "topicName": "Delayed, lost & damaged bags",
+    "clockSlug": "at-baggage-office",
+    "isSpecialCase": true,
+    "jurisdiction": "US & International",
+    "headlineNumber": "5-14 days typical; 21 days intl",
+    "plainEnglishSummary": "Airlines often call a bag lost after 5 to 14 days. On international trips you can treat it as lost after 21 days, or sooner if the airline admits it.",
+    "whatYouCanClaim": [
+      "Delayed: expenses and possibly the bag fee",
+      "Lost: contents, bag and fee, within limits"
+    ],
+    "whatNotToDo": [
+      "Do not stop claiming interim expenses while you wait"
+    ],
+    "doneByYou": [
+      "File the report at once",
+      "Ask the airline when it declares bags lost"
+    ],
+    "doneByAgentPrompt": "Help me with: Delayed bag vs. lost bag. Use https://everyairlinerule.com/special-cases/delayed-vs-lost-bag.md (rule: Montreal Convention art. 17(3); DOT baggage guidance). Ask me for my flight number, date, route, ticket price, how I paid and what the airline offered. Check whether I meet each condition, say plainly if I do not, then draft a short written claim and a dated timeline. Do not send anything or accept any offer without my approval.",
+    "sourceCitation": "Montreal Convention art. 17(3); DOT baggage guidance",
+    "sourceUrl": "https://www.transportation.gov/lost-delayed-or-damaged-baggage",
+    "lastVerified": "2026-12-12"
+  },
+  {
+    "slug": "bag-expense-receipts",
+    "title": "No receipts for bag essentials",
+    "topicSlug": "baggage-claims",
+    "topicName": "Delayed, lost & damaged bags",
+    "clockSlug": "at-baggage-office",
+    "isSpecialCase": true,
+    "jurisdiction": "US & International",
+    "headlineNumber": "Reasonable and verifiable",
+    "plainEnglishSummary": "Airlines repay reasonable expenses you can verify. Without a receipt, use a card statement or order history. Payment without any proof is not guaranteed.",
+    "whatYouCanClaim": [
+      "Expenses you can prove"
+    ],
+    "whatNotToDo": [
+      "Do not make up receipts or amounts"
+    ],
+    "doneByYou": [
+      "Pull card statements and app receipts",
+      "Write a list with date, item and price"
+    ],
+    "doneByAgentPrompt": "Help me with: No receipts for bag essentials. Use https://everyairlinerule.com/special-cases/bag-expense-receipts.md (rule: 14 CFR Part 254; Montreal Convention art. 19). Ask me for my flight number, date, route, ticket price, how I paid and what the airline offered. Check whether I meet each condition, say plainly if I do not, then draft a short written claim and a dated timeline. Do not send anything or accept any offer without my approval.",
+    "sourceCitation": "14 CFR Part 254; Montreal Convention art. 19",
+    "sourceUrl": "https://www.transportation.gov/lost-delayed-or-damaged-baggage",
+    "lastVerified": "2026-12-12"
+  },
+  {
+    "slug": "damaged-bag-wear-and-tear",
+    "title": "Damage vs. wear and tear",
+    "topicSlug": "baggage-claims",
+    "topicName": "Delayed, lost & damaged bags",
+    "clockSlug": "at-baggage-office",
+    "isSpecialCase": true,
+    "jurisdiction": "US & International",
+    "headlineNumber": "7 days (intl written notice)",
+    "plainEnglishSummary": "Airlines can refuse normal scuffs. DOT says they cannot exclude damage to wheels, handles, straps and other parts.",
+    "whatYouCanClaim": [
+      "Repair or depreciated value, within liability limits"
+    ],
+    "whatNotToDo": [
+      "Do not accept a blanket 'we don't cover wheels'"
+    ],
+    "doneByYou": [
+      "Photograph before leaving the airport",
+      "Get a repair quote"
+    ],
+    "doneByAgentPrompt": "Help me with: Damage vs. wear and tear. Use https://everyairlinerule.com/special-cases/damaged-bag-wear-and-tear.md (rule: Montreal Convention art. 31; DOT baggage guidance). Ask me for my flight number, date, route, ticket price, how I paid and what the airline offered. Check whether I meet each condition, say plainly if I do not, then draft a short written claim and a dated timeline. Do not send anything or accept any offer without my approval.",
+    "sourceCitation": "Montreal Convention art. 31; DOT baggage guidance",
+    "sourceUrl": "https://www.transportation.gov/lost-delayed-or-damaged-baggage",
+    "lastVerified": "2026-12-12"
+  },
+  {
+    "slug": "codeshare-runaround",
+    "title": "Codeshare runaround",
+    "topicSlug": "awards-and-codeshares",
+    "topicName": "Award tickets & codeshares",
+    "clockSlug": "carrier-claim-window",
+    "isSpecialCase": true,
+    "jurisdiction": "US & International",
+    "headlineNumber": "Who operated vs. who sold",
+    "plainEnglishSummary": "For bag fees, file with the airline that flew your last flight. For EU261 cash, claim from the operating airline. For a ticket refund, start with whoever charged your card.",
+    "whatYouCanClaim": [
+      "The same rights as on any covered flight"
+    ],
+    "whatNotToDo": [
+      "Do not let each airline point at the other without a written answer"
+    ],
+    "doneByYou": [
+      "Note marketing and operating airline",
+      "Send written claims to the right one and keep replies"
+    ],
+    "doneByAgentPrompt": "Help me with: Codeshare runaround. Use https://everyairlinerule.com/special-cases/codeshare-runaround.md (rule: 14 CFR 260.5, 260.6; Regulation (EC) No 261/2004 art. 2, 5). Ask me for my flight number, date, route, ticket price, how I paid and what the airline offered. Check whether I meet each condition, say plainly if I do not, then draft a short written claim and a dated timeline. Do not send anything or accept any offer without my approval.",
+    "sourceCitation": "14 CFR 260.5, 260.6; Regulation (EC) No 261/2004 art. 2, 5",
+    "sourceUrl": "https://www.law.cornell.edu/cfr/text/14/260.5",
+    "lastVerified": "2026-12-12"
+  },
+  {
+    "slug": "ota-booking-disputes",
+    "title": "Third-party booking dispute",
+    "topicSlug": "otas-and-agents",
+    "topicName": "Online travel agencies (OTAs)",
+    "clockSlug": "carrier-claim-window",
+    "isSpecialCase": true,
+    "jurisdiction": "US DOT",
+    "headlineNumber": "Merchant of record pays",
+    "plainEnglishSummary": "Airline says ask the agency, agency says ask the airline. Look at your card statement. The merchant of record handles the airfare refund.",
+    "whatYouCanClaim": [
+      "Airfare refund from the merchant of record"
+    ],
+    "whatNotToDo": [
+      "Do not accept either side's refusal without it in writing"
+    ],
+    "doneByYou": [
+      "Send one message to both with your statement line",
+      "Use a card dispute if the 60-day window is open"
+    ],
+    "doneByAgentPrompt": "Help me with: Third-party booking dispute. Use https://everyairlinerule.com/special-cases/ota-booking-disputes.md (rule: 14 CFR 260.6(d)-(e)). Ask me for my flight number, date, route, ticket price, how I paid and what the airline offered. Check whether I meet each condition, say plainly if I do not, then draft a short written claim and a dated timeline. Do not send anything or accept any offer without my approval.",
+    "sourceCitation": "14 CFR 260.6(d)-(e)",
+    "sourceUrl": "https://www.law.cornell.edu/cfr/text/14/260.6",
+    "lastVerified": "2026-12-12"
+  },
+  {
+    "slug": "award-ticket-disruptions",
+    "title": "Award ticket disrupted",
+    "topicSlug": "awards-and-codeshares",
+    "topicName": "Award tickets & codeshares",
+    "clockSlug": "refund-clock",
+    "isSpecialCase": true,
+    "jurisdiction": "US & International",
+    "headlineNumber": "Miles + cash back",
+    "plainEnglishSummary": "Award seats keep refund rights. EU261 also covers frequent-flyer tickets on covered flights.",
+    "whatYouCanClaim": [
+      "Miles and taxes back if you do not fly",
+      "EU261 compensation where the flight qualifies"
+    ],
+    "whatNotToDo": [
+      "Do not cancel the award yourself before the airline records its cancellation"
+    ],
+    "doneByYou": [
+      "Screenshot the award booking and balance"
+    ],
+    "doneByAgentPrompt": "Help me with: Award ticket disrupted. Use https://everyairlinerule.com/special-cases/award-ticket-disruptions.md (rule: 14 CFR 260.6; Regulation (EC) No 261/2004 art. 3(3)). Ask me for my flight number, date, route, ticket price, how I paid and what the airline offered. Check whether I meet each condition, say plainly if I do not, then draft a short written claim and a dated timeline. Do not send anything or accept any offer without my approval.",
+    "sourceCitation": "14 CFR 260.6; Regulation (EC) No 261/2004 art. 3(3)",
+    "sourceUrl": "https://www.transportation.gov/individuals/aviation-consumer-protection/refunds",
+    "lastVerified": "2026-12-12"
+  },
+  {
+    "slug": "separate-tickets-missed-connection",
+    "title": "Separate tickets, missed connection",
+    "topicSlug": "rebooking-rerouting",
+    "topicName": "Rebooking & rerouting rights",
+    "clockSlug": "before-accepting-voucher",
+    "isSpecialCase": true,
+    "jurisdiction": "US & International",
+    "headlineNumber": "Each ticket stands alone",
+    "plainEnglishSummary": "On separate tickets, the second airline usually owes you nothing if the first one made you late. Each ticket is judged on its own.",
+    "whatYouCanClaim": [
+      "Refund or compensation only for the ticket that was itself disrupted",
+      "Possible travel insurance or card trip-delay benefit"
+    ],
+    "whatNotToDo": [
+      "Do not assume through-ticket protection",
+      "Do not no-show the second flight without calling first"
+    ],
+    "doneByYou": [
+      "Call the second airline before departure",
+      "Check your card and insurance benefits"
+    ],
+    "doneByAgentPrompt": "Help me with: Separate tickets, missed connection. Use https://everyairlinerule.com/special-cases/separate-tickets-missed-connection.md (rule: 14 CFR 260.2 (itinerary); Regulation (EC) No 261/2004 art. 7). Ask me for my flight number, date, route, ticket price, how I paid and what the airline offered. Check whether I meet each condition, say plainly if I do not, then draft a short written claim and a dated timeline. Do not send anything or accept any offer without my approval.",
+    "sourceCitation": "14 CFR 260.2 (itinerary); Regulation (EC) No 261/2004 art. 7",
+    "sourceUrl": "https://www.law.cornell.edu/cfr/text/14/260.2",
+    "lastVerified": "2026-12-12"
+  },
+  {
+    "slug": "cabin-downgrade-refund",
+    "title": "Downgrade: getting a partial refund",
+    "topicSlug": "downgrades",
+    "topicName": "Cabin & seat downgrades",
+    "clockSlug": "refund-clock",
+    "isSpecialCase": true,
+    "jurisdiction": "US & International",
+    "headlineNumber": "EU: 30% / 50% / 75%",
+    "plainEnglishSummary": "Under EU261, a downgrade pays back 30%, 50% or 75% of the ticket price by distance, within 7 days. In the U.S., DOT says you get the fare difference if you still fly.",
+    "whatYouCanClaim": [
+      "EU/UK: 30%, 50% or 75% by distance",
+      "U.S.: fare difference, or full refund if you do not fly"
+    ],
+    "whatNotToDo": [
+      "Do not accept miles worth less than your refund"
+    ],
+    "doneByYou": [
+      "Record the seat you paid for and the seat you got"
+    ],
+    "doneByAgentPrompt": "Help me with: Downgrade: getting a partial refund. Use https://everyairlinerule.com/special-cases/cabin-downgrade-refund.md (rule: Regulation (EC) No 261/2004 art. 10; 14 CFR 260.6). Ask me for my flight number, date, route, ticket price, how I paid and what the airline offered. Check whether I meet each condition, say plainly if I do not, then draft a short written claim and a dated timeline. Do not send anything or accept any offer without my approval.",
+    "sourceCitation": "Regulation (EC) No 261/2004 art. 10; 14 CFR 260.6",
+    "sourceUrl": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32004R0261",
+    "lastVerified": "2026-12-12"
+  },
+  {
+    "slug": "unused-ancillary-fees",
+    "title": "Unused seat or bag fees",
+    "topicSlug": "ancillary-fees",
+    "topicName": "Ancillary & add-on fee refunds",
+    "clockSlug": "refund-clock",
+    "isSpecialCase": true,
+    "jurisdiction": "US DOT",
+    "headlineNumber": "7 business days by card / 20 calendar days otherwise",
+    "plainEnglishSummary": "Lost your paid seat after a change, or a bag fee for a canceled flight? You did not get the service, so ask for the fee back.",
+    "whatYouCanClaim": [
+      "The fee for any extra not delivered"
+    ],
+    "whatNotToDo": [
+      "Do not count a no-show by choice; that is not covered"
+    ],
+    "doneByYou": [
+      "List each fee from your receipt",
+      "Name the one you did not receive"
+    ],
+    "doneByAgentPrompt": "Help me with: Unused seat or bag fees. Use https://everyairlinerule.com/special-cases/unused-ancillary-fees.md (rule: 14 CFR 260.4). Ask me for my flight number, date, route, ticket price, how I paid and what the airline offered. Check whether I meet each condition, say plainly if I do not, then draft a short written claim and a dated timeline. Do not send anything or accept any offer without my approval.",
+    "sourceCitation": "14 CFR 260.4",
+    "sourceUrl": "https://www.law.cornell.edu/cfr/text/14/260.4",
+    "lastVerified": "2026-12-12"
+  },
+  {
+    "slug": "24-hour-rule-under-7-days",
+    "title": "Booked under 7 days out",
+    "topicSlug": "24-hour-rule",
+    "topicName": "24-hour hold & cancellation rule",
+    "clockSlug": "24-hour-window",
+    "isSpecialCase": true,
+    "jurisdiction": "US DOT",
+    "headlineNumber": "7-day cutoff",
+    "plainEnglishSummary": "The federal 24-hour rule does not cover bookings made less than 7 days before departure. Some airlines still allow free cancellation by their own policy.",
+    "whatYouCanClaim": [
+      "Only what the airline's policy or your fare allows"
+    ],
+    "whatNotToDo": [
+      "Do not assume you have 24 hours"
+    ],
+    "doneByYou": [
+      "Check the airline's terms before you buy",
+      "If the airline later cancels, use the refund rule"
+    ],
+    "doneByAgentPrompt": "Help me with: Booked under 7 days out. Use https://everyairlinerule.com/special-cases/24-hour-rule-under-7-days.md (rule: 14 CFR 259.5(b)(4)). Ask me for my flight number, date, route, ticket price, how I paid and what the airline offered. Check whether I meet each condition, say plainly if I do not, then draft a short written claim and a dated timeline. Do not send anything or accept any offer without my approval.",
+    "sourceCitation": "14 CFR 259.5(b)(4)",
+    "sourceUrl": "https://www.law.cornell.edu/cfr/text/14/259.5",
+    "lastVerified": "2026-12-12"
+  }
+]
