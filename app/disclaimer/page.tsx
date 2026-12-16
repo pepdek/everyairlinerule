@@ -5,6 +5,6 @@ export default function Page() {
     <p>Whether a rule applies depends on facts we cannot see. We do not guarantee any refund, payment or outcome.</p>
     <p>We are not affiliated with any airline, the U.S. DOT, the European Union or the UK CAA.</p>
     <p>Checker answers and claim details stay in your browser&rsquo;s local storage. Payments, when switched on, are processed by Stripe.</p>
-    <p>We use Google Analytics to count visits and button clicks. We never send it your name, booking code or flight details. In the EU, UK and Switzerland it sets no cookies.</p>
+    <p>We use Google Analytics to count visits, button clicks and how many rules matched a check. We never send it your name, booking code, flight details or anything you type. In the EU, UK and Switzerland it sets no cookies.</p>
     <p>Some links are ads. We earn a commission if you use them, and they are labelled.</p></div>);
 }

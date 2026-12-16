@@ -37,7 +37,7 @@ export default function MyClaim() {
       ))}</ul>
       <h2>Notes</h2><textarea aria-label="Notes" className="field" rows={4} value={c.notes} onChange={(v) => up({ notes: v.target.value })} />
       <div className="mt-4 flex gap-3">
-        <button className="cta" onClick={() => download("claim-brief.md", md())}>Export Markdown</button>
+        <button className="cta" onClick={() => download("claim-brief.md", md())} data-event="claim_export">Export Markdown</button>
         <button className="btn" onClick={() => { if (confirm("Clear this claim?")) up(empty); }}>Clear</button>
       </div>
     </div>
