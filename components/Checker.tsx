@@ -52,7 +52,7 @@ export function Checker() {
           <label className="flex gap-2 mt-3 text-sm font-semibold"><input type="checkbox" checked={s.notAccepted} onChange={(e) => set({ notAccepted: e.target.checked })} />
             I have NOT accepted a voucher or rebooking yet</label>
         </fieldset>
-        <button type="button" className="cta" onClick={() => { setDone(true); track("check_run", { event_type: s.event, region: s.region }); }}>Check my flight (free)</button>
+        <button type="button" className="cta" onClick={() => { setDone(true); track("check_run", { event_type: s.event, region: s.region, rules_matched: results.length }); }}>Check my flight (free)</button>
       </div>
 
       {done && (
