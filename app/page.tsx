@@ -18,7 +18,7 @@ export default function Home() {
   return (
     <>
       <h1 className="max-w-4xl sm:!text-6xl">Every airline rule in the book.</h1>
-      <p className="mt-5 mb-8 max-w-2xl text-lg text-muted">All {rules.length} ways to get your money back from every airline in the US ({inUS}), EU ({inEU}) and UK ({inUK}), every rule. Each with what it actually owes, its deadline and the law it comes from. {closeEarly} close in the first 8 days.</p>
+      <p className="mt-5 mb-8 max-w-2xl text-lg text-muted">U.S. flights first, in dollars. All {rules.length} ways to get your money back from every airline in the US ({inUS}), EU ({inEU}) and UK ({inUK}), every rule. Each with what it actually owes, its deadline and the law it comes from. {closeEarly} close in the first 8 days.</p>
       <PayChart />
       <Deadlines />
       <h2>Check your flight</h2>

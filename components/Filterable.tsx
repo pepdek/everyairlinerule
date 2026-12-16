@@ -15,6 +15,9 @@ const who: [string, string[]][] = [
   ["Airline refused", ["escalation-complaints"]],
 ];
 
+// U.S. rules lead. Array.sort is stable, so the main-rules order is kept inside each group.
+const order = (j: string) => (j === "US DOT" ? 0 : j === "US & International" ? 1 : j === "EU261" ? 2 : 3);
+
 export function Filterable({ rules }: { rules: AirlineRule[] }) {
   const [q, setQ] = useState("");
   const [j, setJ] = useState("All");
@@ -29,6 +32,7 @@ export function Filterable({ rules }: { rules: AirlineRule[] }) {
   );
   const shown = base.filter((r) => topic === "all" || r.topicSlug === topic);
   if (sort === "az") shown.sort((a, b) => a.title.localeCompare(b.title));
+  else shown.sort((a, b) => order(a.jurisdiction) - order(b.jurisdiction)); // U.S. rules first, then EU, then UK; stable within each
   const tabs = [["all", "All"], ...topics].map(([slug, name]) => ({ slug, name, n: slug === "all" ? base.length : base.filter((r) => r.topicSlug === slug).length }));
 
   return (
@@ -36,7 +40,7 @@ export function Filterable({ rules }: { rules: AirlineRule[] }) {
       <div className="flex flex-wrap gap-2">
         <input className="field !w-auto flex-1 min-w-56" placeholder="Search: bag, voucher, 261, bumped" aria-label="Search rules" value={q} onChange={(e) => setQ(e.target.value)} />
         <select className="field !w-auto" aria-label="Which law" value={j} onChange={(e) => setJ(e.target.value)}>
-          {["All", ...new Set(rules.map((r) => r.jurisdiction))].map((x) => <option key={x} value={x}>{x === "All" ? "Every law" : x}</option>)}
+          {["All", ...[...new Set(rules.map((r) => r.jurisdiction))].sort((a, b) => order(a) - order(b))].map((x) => <option key={x} value={x}>{x === "All" ? "Every law" : x}</option>)}
         </select>
         <select className="field !w-auto" aria-label="Sort" value={sort} onChange={(e) => setSort(e.target.value)}>
           <option value="common">Main rules first</option><option value="az">A to Z</option>

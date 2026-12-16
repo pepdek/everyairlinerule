@@ -4,15 +4,15 @@ import { useState } from "react";
 
 // Fixed per-person amounts stated in the rule entries. Placed by face value; currencies are not converted.
 const points = [
+  { cur: "$", v: 1075, name: "U.S. bumping, 200% of fare", slug: "involuntary-bumping-compensation" },
+  { cur: "$", v: 2150, name: "U.S. bumping, 400% of fare", slug: "involuntary-bumping-compensation" },
+  { cur: "$", v: 4700, name: "U.S. domestic bag liability limit", slug: "delayed-bag-expenses" },
   { cur: "£", v: 220, name: "UK261, under 1,500 km", slug: "uk261-compensation" },
   { cur: "€", v: 250, name: "EU261, up to 1,500 km", slug: "eu261-compensation" },
   { cur: "£", v: 350, name: "UK261, 1,500 to 3,500 km", slug: "uk261-compensation" },
   { cur: "€", v: 400, name: "EU261, 1,500 to 3,500 km", slug: "eu261-compensation" },
   { cur: "£", v: 520, name: "UK261, over 3,500 km", slug: "uk261-compensation" },
   { cur: "€", v: 600, name: "EU261, over 3,500 km", slug: "eu261-compensation" },
-  { cur: "$", v: 1075, name: "U.S. bumping, 200% of fare", slug: "involuntary-bumping-compensation" },
-  { cur: "$", v: 2150, name: "U.S. bumping, 400% of fare", slug: "involuntary-bumping-compensation" },
-  { cur: "$", v: 4700, name: "U.S. domestic bag liability limit", slug: "delayed-bag-expenses" },
 ];
 const MIN = 200, MAX = 40000;
 const pos = (v: number) => `${(Math.log(v / MIN) / Math.log(MAX / MIN)) * 100}%`;
@@ -21,7 +21,7 @@ const short = (v: number) => (v >= 1000 ? `${v / 1000}k` : String(v));
 
 export function PayChart() {
   const [n, setN] = useState(1);
-  const [i, setI] = useState(5);
+  const [i, setI] = useState(1);
   const p = points[i];
   const amount = `${p.cur}${(p.v * n).toLocaleString("en-US")}`;
   const flip = p.v * n > 3000;
@@ -54,7 +54,7 @@ export function PayChart() {
         ))}
       </div>
       <p className="mt-3 text-sm text-muted">
-        Each square is one rule amount, in its own currency. Conditions apply to every one, and a bag limit is a ceiling on proven losses.{" "}
+        Each square is one rule amount. U.S. rules pay in dollars; EU and UK rules pay in euros and pounds, shown as they are written in the law. Conditions apply to every one, and a bag limit is a ceiling on proven losses.{" "}
         <Link className="u text-ink" href={`/rules/${p.slug}`}>Check the conditions</Link>
       </p>
     </section>
